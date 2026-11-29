@@ -2,18 +2,18 @@
   "total": 60,
   "articles": [
     "eu-procedure-on-temporary-derogations-to-import-plants-and-plant-products",
-    "maximum-residue-level-for-mepiquat",
     "voluntary-use-by-non-eu-countries-of-the-electronic-system-for-agricultural-non-customs-formalities-elan",
     "eu-vision-2040-for-fisheries-and-aquaculture",
+    "maximum-residue-level-for-mepiquat",
     "maximum-residue-levels-for-chlorfenapyr",
     "eu-rules-on-recycled-plastic-used-in-food-packaging-updates-and-clarifications",
-    "maximum-residue-levels-for-maleic-hydrazide",
     "food-contact-materials-authorised-substances",
+    "maximum-residue-levels-for-maleic-hydrazide",
     "list-of-union-quarantine-pests-and-plant-health-import-requirements",
     "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
-    "bivalve-molluscs-hygiene-requirements",
     "maximum-residue-levels-for-folpet",
-    "the-elan-data-model",
+    "list-of-union-quarantine-pests-and-plant-health-import-requirements",
+    "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
     "maximum-residue-level-for-ethofumesate",
     "maximum-residue-levels-for-fenpropathrin",
     "maximum-residue-levels-for-profenofos2",
@@ -21,15 +21,15 @@
     "maximum-residue-levels-for-endosulfan",
     "maximum-residue-levels-for-cyflumetofen",
     "maximum-residue-levels-for-cycloxydim",
-    "food-additives-steviol-glycosides",
     "latest-pesticide-non-renewals-withdrawals-restrictions-and-non-approvals-2026",
     "maximum-residue-levels-for-acetamiprid",
-    "upcoming-eu-regulatory-changes-and-opportunities-for-feedback",
-    "chlorinated-paraffins-in-food",
-    "public-health-lists-of-countries-that-can-export-animal-products-to-the-eu-mid-2026-update",
+    "food-additives-steviol-glycosides",
+    "bio-based-plastic-packaging",
     "food-additives-curdlan-e-424",
     "n-nitrosamines-in-food",
-    "bio-based-plastic-packaging",
+    "chlorinated-paraffins-in-food",
+    "public-health-lists-of-countries-that-can-export-animal-products-to-the-eu-mid-2026-update",
+    "upcoming-eu-regulatory-changes-and-opportunities-for-feedback",
     "reports-on-non-compliance-with-eu-food-law-and-agri-food-fraud-september-2026"
   ],
   "publications": [
@@ -64,5 +64,5 @@
     "impacts_regulatory_change_europe_middle_east_2024_pdf",
     "impacts_regulatory_change_asia_2024_pdf"
   ],
-  "fetched_at": "2026-11-28T15:01:17.854884+00:00"
+  "fetched_at": "2026-11-29T15:01:27.324095+00:00"
 }
