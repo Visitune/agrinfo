@@ -1,0 +1,32 @@
+{
+  "id": "maximum-residue-level-for-hexythiazox",
+  "title": "Maximum residue level for hexythiazox",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-level-for-hexythiazox/",
+  "pub_date": "2025-07-18",
+  "revised_date": "Nov. 25, 2026",
+  "regulation": "",
+  "summary": "EU to raise MRLs for hexythiazox in hops and birds’ eggs from January 2027",
+  "tags": [
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.963967+00:00",
+  "update": "The European Union (EU) will increase the maximum residue levels (MRLs) for hexythiazox in hops from 3 to 20 mg/kg, and in birds’ eggs from 0.01 to 0.05 mg/kg, in line with Codex Alimentarius MRLs.",
+  "impacted_products": "Hops, birds’ eggs",
+  "what_changing": "The MRL for hexythiazox in hops will be raised from 3 mg/kg to 20 mg/kg.\n\nThe MRL for hexythiazox in birds’ eggs will be raised from the limit of determination (LOD) of 0.01 mg/kg to 0.05 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
+  "why": "The MRLs for hops and birds’ eggs have been amended to align with Codex Alimentarius Commission maximum residue limits (CXLs) for hexythiazox on these products. The European Food Safety Authority did not identify risks to consumers at these levels ( EFSA 2025 ).",
+  "timeline": "The new MRLs are expected to apply from January 2027 .",
+  "actions": "",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
+  "resources": "EFSA (2025) Scientific support for preparing an EU position in the 56th Session of the Codex Committee on Pesticide Residues (CCPR) . EFSA Journal, 23(10): e9640. Commission Regulation (EU) 2025/1305 as regards maximum residue levels for amidosulfuron, azoxystrobin, hexythiazox, isoxaben, picloram, propamocarb, sodium silver thiosulfate and tefluthrin in or on certain products",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+    "https://eur-lex.europa.eu/eli/reg/2025/1305/oj/eng"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-02T01:06:57.111702+00:00",
+  "title_fr": "Limite maximale de résidus pour l’hexythiazox",
+  "summary_fr": "L’UE va relever les LMR pour l’hexythiazox dans le houblon et les œufs d’oiseaux à partir de janvier 2027",
+  "impacted_products_fr": "Houblon, œufs d’oiseaux",
+  "translated_at": "2026-12-02T01:07:00.622644+00:00"
+}

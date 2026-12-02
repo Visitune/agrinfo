@@ -1,0 +1,35 @@
+{
+  "id": "pesticide-residues-in-foods-for-infants-and-young-children",
+  "title": "Pesticide residues in foods for infants and young children",
+  "url": "https://agrinfo.eu/book-of-reports/pesticide-residues-in-foods-for-infants-and-young-children/",
+  "pub_date": "2026-11-26",
+  "revised_date": "",
+  "regulation": "",
+  "summary": "EU to lower residue levels for haloxyfop and endrin in foods for infants and young children from …",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.311894+00:00",
+  "update": "The European Union (EU) does not permit the use of certain pesticides, including endrin and haloxyfop, in foods for infants and young children – infant formula, follow-on formula, and food for special medical purposes. Today, residues of these substances in such foods must not exceed 0.003 mg/kg.\n\nFor two of the prohibited substances, the European Commission proposes to lower this level to align with the maximum residue levels (MRLs) that apply for cow’s milk, as follows:\n\nendrin: 0.001 mg/kg haloxyfop: 0.002 mg/kg.\n\nMembers of the World Trade Organization (WTO) can comment on two proposals – one relating to infant formula, the other to food for special medical purposes – until 9 January 2027 .",
+  "impacted_products": "Infant formula and follow-on formula, and food for special medical purposes developed to satisfy the nutritional requirements of infants and young children.",
+  "what_changing": "Certain pesticides cannot be used on crops that are used to produce foods for infants and young children. Under current rules, residues of these substances in such foods must not exceed 0.003 mg/kg.\n\nThe European Commission proposes to lower this level for two of the prohibited pesticides, haloxyfop and endrin, in infant formula and follow-on formula, and food for special medical purposes for infants and young children.\n\nThe proposed new levels are:\n\nendrin: 0.001 mg/kg haloxyfop: 0.002 mg/kg.\n\nThe proposed changes will apply to Regulation 2016/127 on infant and follow-on formula, and Regulation 2016/128 on medical foods for infants and young children.",
+  "why": "This change will align the EU rules for these infant foods with an assessment by the European Food Safety Authority ( EFSA 2018 ), and with the current MRLs for endrin and haloxyfop in cow’s milk (Regulation 396/2005 ).",
+  "timeline": "The new Regulation is expected to be published in mid-2027 . The lower residue levels for endrin and haloxyfop will apply from mid-2028 .",
+  "actions": "Competent authorities of countries that are members of the WTO can submit comments on both EU proposals ( G/SPS/N/EU/988 and G/SPS/N/EU/989 ) by emailing the EU SPS Enquiry Point until 9 January 2027 .",
+  "background": "Infants and young children, especially those with specific nutritional requirements for medical reasons, are a particularly vulnerable group. For this reason, the EU sets specific requirements regarding infant foods, including strict rules related to the use of pesticides on crops used in their production. There are three different mechanisms for regulating pesticide residues in infant formula and follow-on formula (Regulation 2016/127 ):\n\ngeneral limit : residues must not exceed 0.01 mg/kg per active substance. This applies to all pesticides except for those in Annexes IV and V (see below) lower limits for listed substances : strict limits apply to the substances specified in Annex IV prohibited substances : infant formula may not be produced from agricultural products grown with plant protection products containing the substances listed in Annex V, which include endrin and haloxyfop.\n\nFoods for special medical purposes are aimed at infants with a specific disease, disorder, or medical condition. These foods are developed specifically to satisfy certain nutritional needs and are therefore subject to requirements that are different to those for healthy infants (Regulation 2016/128 ).\n\nThe following pesticides cannot be used on crops used to produce infant formula and follow-on formula:\n\naldrin and dieldrin disulfoton endrin fensulfothion fentin haloxyfop heptachlor and trans-heptachlor epoxide hexachlorobenzene nitrofen omethoate terbufos.",
+  "resources": "EFSA (2026) Scientific opinion on pesticides in foods for infants and young children . EFSA Journal, 16: e05286. Commission Delegated Regulation (EU) 2016/127 as regards the specific compositional and information requirements for infant formula and follow-on formula and as regards requirements on information relating to infant and young child feeding Commission Delegated Regulation (EU) 2016/128 as regards the specific compositional and information requirements for food for special medical purposes Regulation (EC) No 396/2005 on maximum residue levels of pesticides in or on food and feed of plant and animal origin",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/eli/reg_del/2016/127/oj/eng",
+    "https://eur-lex.europa.eu/eli/reg_del/2016/128/oj/eng",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20260819",
+    "https://eur-lex.europa.eu/eli/reg/2005/396/oj/eng"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2016/127/oj/eng",
+  "detail_fetched_at": "2026-12-02T01:06:45.794376+00:00",
+  "title_fr": "Résidus de pesticides dans les aliments destinés aux nourrissons et aux jeunes enfants",
+  "summary_fr": "L'UE va abaisser les teneurs en résidus d'haloxyfop et d'endrine dans les aliments destinés aux nourrissons et aux jeunes enfants à partir du …",
+  "impacted_products_fr": "Préparations pour nourrissons et préparations de suite, ainsi qu’aliments destinés à des fins médicales spéciales élaborés pour répondre aux besoins nutritionnels des nourrissons et des jeunes enfants.",
+  "translated_at": "2026-12-02T01:06:50.098580+00:00"
+}

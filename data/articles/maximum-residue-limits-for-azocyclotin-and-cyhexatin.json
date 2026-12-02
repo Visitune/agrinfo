@@ -1,0 +1,31 @@
+{
+  "id": "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
+  "title": "Maximum residue limits for azocyclotin and cyhexatin",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-limits-for-azocyclotin-and-cyhexatin/",
+  "pub_date": "2025-10-27",
+  "revised_date": "Nov. 20, 2026",
+  "regulation": "",
+  "summary": "EU to reduce MRLs for azocyclotin and cyhexatin on apples, oranges, and grapes to 0.01 mg/kg",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.964929+00:00",
+  "update": "The EU will reduce the MRLs for azocyclotin and cyhexatin (sum of azocyclotin and cyhexatin expressed as cyhexatin) on apples, oranges, and wine grapes.\n\nThe EU will also reduce the current LODs on bulb vegetables, and increase the LOD on honey and other apiculture products from 0.01 to 0.05 mg/kg.\n\nThe changes are summarised in Table 1.",
+  "impacted_products": "",
+  "what_changing": "The EU proposes to reduce the MRLs for the combined residues of azocyclotin and cyhexatin (reported as cyhexatin equivalents) on apples, oranges, and wine grapes.\n\nThe EU also proposes to reduce the current LODs on bulb vegetables, and to increase the LOD in honey and other apiculture products from 0.01 to 0.05 mg/kg.\n\nThe proposed changes are summarised in Table 1.",
+  "why": "Azocyclotin and cyhexatin have never been approved for use within the EU, and the MRLs for imported produce that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation, the European Food Safety Authority was unable to establish or confirm appropriate toxicological reference values (TRVs) for azocyclotin and cyhexatin based on the data available (see EFSA invites submission of data to support review of certain MRLs ). Consequently, EFSA could only perform an indicative dietary risk assessment, and not a full consumer risk assessment based on validated TRVs ( EFSA 2023 ).",
+  "timeline": "The new MRLs are expected to apply from July 2027 .",
+  "actions": "Suppliers of apples, oranges, and grapes to the EU market should review their existing use of azocyclotin and cyhexatin, and start to look for alternative (chemical or non-chemical) solutions in anticipation of the MRL reductions.",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU - Questions and Answers .",
+  "resources": "EFSA (2023) Targeted review of maximum residue levels (MRLs) for azocyclotin and cyhexatin . EFSA Journal, 21(6): 8038.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-02T01:07:12.569823+00:00",
+  "title_fr": "Limites maximales de résidus pour l’azocyclotin et la cyhexatine",
+  "summary_fr": "L'UE va réduire les LMR pour l'azocyclotin et le cyhexatin sur les pommes, les oranges et les raisins à 0,01 mg/kg",
+  "translated_at": "2026-12-02T01:07:15.025114+00:00"
+}

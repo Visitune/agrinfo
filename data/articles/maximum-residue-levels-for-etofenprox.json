@@ -1,0 +1,32 @@
+{
+  "id": "maximum-residue-levels-for-etofenprox",
+  "title": "Maximum residue levels for etofenprox",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-etofenprox/",
+  "pub_date": "2026-11-26",
+  "revised_date": "",
+  "regulation": "",
+  "summary": "EU to raise etofenprox MRLs on rice and some animal products from January 2027",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.311206+00:00",
+  "update": "The MRLs for etofenprox in rice and some animal products will be raised from January 2027 in line with Codex Alimentarius MRLs, as summarised in Table 1.",
+  "impacted_products": "Rice, products of animal origin (swine, cattle, sheep, goat, horse, poultry, other farmed terrestrial animals, milk)",
+  "what_changing": "The MRLs for etofenprox in rice and certain animal products will be raised as summarised in Table 1.",
+  "why": "The EU is aligning the MRLs for etofenprox with the Codex Maximum Residue Limits (CXLs), which the European Food Safety Authority has concluded are acceptable for consumer safety ( CAC 2025 ; EFSA 2025 ).",
+  "timeline": "The new MRLs are expected to apply from January 2027 .",
+  "actions": "",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .",
+  "resources": "CAC (2025) Forty-eighth Session , Rome, Italy, 10–14 November, Codex Alimentarius Commission. EFSA (2025) Scientific support for preparing an EU position in the 56th Session of the Codex Committee on Pesticide Residues (CCPR) . EFSA Journal, 23: e9640.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-02T01:06:33.572231+00:00",
+  "title_fr": "Limites maximales de résidus pour l’étofénprox",
+  "summary_fr": "L’UE va relever les LMR d’étofenprox sur le riz et certains produits animaux à partir de janvier 2027",
+  "impacted_products_fr": "Riz, produits d’origine animale (porcins, bovins, ovins, caprins, équidés, volailles, autres animaux terrestres d’élevage, lait)",
+  "translated_at": "2026-12-02T01:06:37.575309+00:00"
+}

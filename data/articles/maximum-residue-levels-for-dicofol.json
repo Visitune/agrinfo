@@ -1,0 +1,31 @@
+{
+  "id": "maximum-residue-levels-for-dicofol",
+  "title": "Maximum residue levels for dicofol",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-dicofol/",
+  "pub_date": "2025-10-27",
+  "revised_date": "Nov. 20, 2026",
+  "regulation": "",
+  "summary": "EU to reduce MRLs for dicofol with particular impacts on melons, cotton seeds, teas, hops, and poultry …",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.964692+00:00",
+  "update": "Because the European Food Safety Authority was unable to complete a risk assessment of dicofol due to a lack of relevant data, the European Union (EU) will reduce the maximum residue levels (MRLs) for this pesticide to the limit of determination (LOD) in or on several products, with melons, cotton seeds, teas, hops, and poultry products being the most impacted (see Table 1). Dicofol has never been approved for use within the EU.\n\nThe EU will also reduce the current LODs on some other products.",
+  "impacted_products": "",
+  "what_changing": "The EU will reduce the MRLs for dicofol as summarised in Table 1.",
+  "why": "Dicofol has never been approved for use within the EU, and the MRLs for imported produce that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation (see EFSA invites submission of data to support review of certain MRLs ), the European Food Safety Authority has concluded that there is not sufficient toxicological data for melons, cotton seeds, teas, hops, and poultry products to allow a complete exposure assessment ( EFSA 2023 ).",
+  "timeline": "The new MRLs are expected to apply from July 2027 .",
+  "actions": "Suppliers to the EU market of melons, cotton seeds, teas, hops, and poultry products should review their existing use of dicofol and start to look for alternative (chemical or non-chemical) solutions in anticipation of the MRL reductions.",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU - Questions and Answers .",
+  "resources": "EFSA (2023) Targeted review of maximum residue levels (MRLs) for dicofol . EFSA Journal, 21: e8425.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-02T01:07:09.284048+00:00",
+  "title_fr": "Limites maximales de résidus pour le dicofol",
+  "summary_fr": "L’UE va réduire les LMR pour le dicofol, ce qui aura des répercussions particulières sur les melons, les graines de coton, les thés, le houblon et la volaille…",
+  "translated_at": "2026-12-02T01:07:11.956692+00:00"
+}

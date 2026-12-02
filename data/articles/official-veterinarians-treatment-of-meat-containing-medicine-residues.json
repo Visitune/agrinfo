@@ -1,0 +1,36 @@
+{
+  "id": "official-veterinarians-treatment-of-meat-containing-medicine-residues",
+  "title": "Official veterinarians’ treatment of meat containing medicine residues",
+  "url": "https://agrinfo.eu/book-of-reports/official-veterinarians-treatment-of-meat-containing-medicine-residues/",
+  "pub_date": "2026-11-27",
+  "revised_date": "",
+  "regulation": "2026/2408",
+  "summary": "EU clarifies that where the withdrawal period of a medicine was not respected, products from farmed animals …",
+  "tags": [
+    "Food safety",
+    "Veterinary residues"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.310433+00:00",
+  "update": "When farm animals are treated with medicines, farmers must wait for a specific period (called the withdrawal period) before sending them for slaughter. This ensures that no medicine residues remain in the meat.\n\nThis new Regulation clarifies how meat and other parts of an animal must be handled if an official veterinarian finds that this withdrawal period has not been respected. The products must be declared unfit for human consumption and must not enter the food chain or the animal feed chain.\n\nIf meat from non-compliant animals has been mixed with other meat and cannot be separated, the competent authorities can restrict its sale, require more checks, increase inspections, or order its withdrawal or destruction.\n\nThe Regulation also requires cooperation between EU Member States when non-compliant products come from another country, ensuring a more consistent approach across Europe.",
+  "impacted_products": "Farmed animals slaughtered for food production",
+  "what_changing": "When farmed animals for meat production are treated with medicines, operators must wait a certain period of time, the “withdrawal period” indicated in the label of the medicine, before sending the animal for slaughter. This is to ensure that there are no residues of the medicine in the meat.\n\nSometimes, when performing the ante-mortem or post-mortem inspection, official veterinarians at the slaughterhouse identify that the withdrawal period has not been respected.\n\nUnder previous rules, the veterinarian must separate compliant and non-compliant animals to ensure that non-compliant animals do not enter the food chain.\n\nThe new Regulation clarifies how official veterinarians must treat meat from non-compliant animals. It establishes that meat from non-compliant animals (or any other part of the animal, such as offal) must be declared unfit for human consumption and classified as Category 2 material according to Regulation 1069/2009 , meaning that it cannot enter either the food chain or the feed chain, and it must be disposed of as an animal by-product.\n\nIf meat from non-compliant animals has been mixed with meat from compliant animals, the risks must be assessed and the competent authority may:\n\nrestrict or prohibit placing products on the market order the operator to increase self-checks intensify official controls order a recall, withdrawal, or destruction.",
+  "why": "Official veterinarians across Europe have not been taking a uniform approach towards treating meat from slaughtered animals where the withdrawal period of a medicine has not been respected.",
+  "timeline": "The new Regulation applies from 19 November 2026 .",
+  "actions": "Non-EU countries must ensure that medicine withdrawal periods are fully respected, and must take appropriate measures to exclude from their exports any products for which the withdrawal period has not been complied with.",
+  "background": "The Official Controls Regulation ( 2017/625 ) states that at any stage of production, processing, and distribution, competent authorities have to perform official controls on residues of relevant substances in food and feed (including substances to be used in food contact materials, contaminants, and non-authorised, prohibited, and undesirable substances).\n\nRegulation 2022/2292 supplements the Official Controls Regulation regarding specific public health requirements for food-producing animals and animal products exported to the EU.\n\nRegulation 37/2010 sets maximum residue levels (MRLs) of pharmacologically active substances in foodstuffs of animal origin.\n\nRegulation 2019/2090 supplements the Official Controls Regulation regarding non-compliance with EU rules on residues of pharmacologically active substances from veterinary medicines or feed additives.",
+  "resources": "Regulation (EU) 2017/625 on official controls and other official activities performed to ensure the application of food and feed law, rules on animal health and welfare, plant health and plant protection products (Official Controls Regulation) Delegated Regulation (EU) 2022/2292 with regard to requirements for the entry into the Union of consignments of food-producing animals and certain goods intended for human consumption Commission Regulation (EU) No 37/2010 on pharmacologically active substances and their classification regarding maximum residue limits in foodstuffs of animal origin Delegated Regulation (EU) 2019/2090 regarding cases of suspected or established non-compliance with Union rules applicable to the use or residues of pharmacologically active substances authorised in veterinary medicinal products or as feed additives or with Union rules applicable to the use or residues of prohibited or unauthorised pharmacologically active substances",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/eli/reg_del/2026/2408/oj/eng",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R1069-20191214",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32017R0625",
+    "https://eur-lex.europa.eu/eli/reg_del/2022/2292/oj",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010R0037"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2026/2408/oj/eng",
+  "detail_fetched_at": "2026-12-02T01:06:21.064675+00:00",
+  "title_fr": "Traitement par les vétérinaires officiels des viandes contenant des résidus de médicaments",
+  "summary_fr": "L’UE précise que lorsque le délai d’attente d’un médicament n’a pas été respecté, les produits issus d’animaux d’élevage…",
+  "impacted_products_fr": "Animaux d’élevage abattus pour la production alimentaire",
+  "translated_at": "2026-12-02T01:06:24.959355+00:00"
+}

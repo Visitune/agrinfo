@@ -1,0 +1,31 @@
+{
+  "id": "maximum-residue-levels-for-azoxystrobin",
+  "title": "Maximum residue levels for azoxystrobin",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-azoxystrobin/",
+  "pub_date": "2022-12-14",
+  "revised_date": "Nov. 25, 2026",
+  "regulation": "2024/1078, 2024/2633, 2025/13…",
+  "summary": "EU to raise MRLs for azoxystrobin in avocados, kumquats, and pineapples from January 2027",
+  "tags": [
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.312395+00:00",
+  "update": "The European Union (EU) will raise the maximum residue levels (MRLs) for azoxystrobin in avocados, kumquats, and pineapples from January 2027.",
+  "impacted_products": "",
+  "what_changing": "The EU will raise the MRLs for azoxystrobin from January 2027 as summarised in Table 1.",
+  "why": "Kumquats are classified within the citrus fruits ( CAC 2014 ). The EU is now setting the azoxystrobin MRL for kumquats at 15 mg/kg to align with the MRLs for citrus fruits.\n\nFor avocados and pineapples, the MRLs are being aligned with the Codex Maximum Residue Limits (CXLs), which the European Food Safety Authority has concluded are acceptable for consumer safety ( CAC 2025 , EFSA 2025 ).",
+  "timeline": "The new MRLs are expected to apply from January 2027 .",
+  "actions": "",
+  "background": "",
+  "resources": "CAC (2014) Thirty-seventh Session CICG , Geneva, Switzerland, 14–18 July, Codex Alimentarius Commission. CAC (2025) Forty-eighth Session , Rome, Italy, 10–14 November, Codex Alimentarius Commission. EFSA (2025) Scientific support for preparing an EU position in the 56th Session of the Codex Committee on Pesticide Residues (CCPR) . EFSA Journal, 23(10): e9640. Commission Regulation (EU) 2025/1305 as regards maximum residue levels for amidosulfuron, azoxystrobin, hexythiazox, isoxaben, picloram, propamocarb, sodium silver thiosulfate and tefluthrin in or on certain products.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/eli/reg/2025/1305/oj/eng",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2025/1305/oj/eng",
+  "detail_fetched_at": "2026-12-02T01:06:54.512705+00:00",
+  "title_fr": "Limites maximales de résidus pour l'azoxystrobine",
+  "summary_fr": "L’UE va relever les LMR pour l’azoxystrobine dans les avocats, les kumquats et les ananas à partir de janvier 2027",
+  "translated_at": "2026-12-02T01:06:56.788807+00:00"
+}

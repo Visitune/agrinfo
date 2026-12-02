@@ -1,0 +1,31 @@
+{
+  "id": "maximum-residue-levels-for-diazinon",
+  "title": "Maximum residue levels for diazinon",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-diazinon/",
+  "pub_date": "2025-10-27",
+  "revised_date": "Nov. 20, 2026",
+  "regulation": "",
+  "summary": "EU proposes to reduce the MRLs for diazinon on various products",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.965151+00:00",
+  "update": "The European Union (EU) will reduce the maximum residue levels (MRLs) for diazinon on various products to the limit of determination (LOD). (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.) This could have particular impacts on exports of almonds, cranberries, pineapples, radishes, onions, sweet peppers, sweet corn, Chinese cabbage, kohlrabies, hops, seed spices, root and rhizome spices, and sugar beet roots.",
+  "impacted_products": "",
+  "what_changing": "The EU will reduce the MRLs for diazinon as summarised in Table 1.",
+  "why": "The MRLs for diazinon that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation (see EFSA invites submission of data to support review of certain MRLs ), the European Food Safety Authority has concluded that the existing MRLs are not substantiated ( EFSA 2023 ). The Regulation was amended during the decision-making process to take into account the presence of this substance in veterinary medicinal products. As a result, the MRLs for liver and kidney of swine, sheep, and goats are lowered to align with Regulation 37/2010 .",
+  "timeline": "The new MRLS are expected to apply from July 2027 .",
+  "actions": "Suppliers of almonds, cranberries, pineapples, radishes, onions, sweet peppers, sweet corn, Chinese cabbage, kohlrabies, hops, seed spices, root and rhizome spices , and sugar beet roots should explore chemical and non-chemical solutions as an alternative to the use of diazinon.",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU – Questions and Answers .",
+  "resources": "EFSA (2023) Targeted review of maximum residue levels (MRLs) for diazinon . EFSA Journal, 21(11): e08426. European Commission (2025) Standing Committee on Plants, Animals, Food and Feed, Section Phytopharmaceuticals – Residues , 24–25 November 2025. Regulation (EU) No 37/2010 on pharmacologically active substances and their classification regarding maximum residue limits in foodstuffs of animal origin.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-02T01:07:16.013144+00:00",
+  "title_fr": "Limites maximales de résidus pour le diazinon",
+  "summary_fr": "L'UE propose de réduire les LMR du diazinon sur divers produits",
+  "translated_at": "2026-12-02T01:07:18.495663+00:00"
+}

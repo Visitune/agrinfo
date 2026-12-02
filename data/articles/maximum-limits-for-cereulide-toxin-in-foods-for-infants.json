@@ -1,0 +1,31 @@
+{
+  "id": "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
+  "title": "Maximum limits for cereulide toxin in foods for infants",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-limits-for-cereulide-toxin-in-foods-for-infants/",
+  "pub_date": "Sept. 3, 2026",
+  "revised_date": "Nov. 27, 2026",
+  "regulation": "",
+  "summary": "EU to set maximum limits for cereulide toxin in foods for infants following widespread contamination and recalls …",
+  "tags": [
+    "Food safety"
+  ],
+  "fetched_at": "2026-12-02T01:06:13.310070+00:00",
+  "update": "The European Commission proposes to introduce maximum limits for cereulide toxin in infant formula, follow-on formula, and foods for special medical purposes intended for infants. The proposed maximum limits are 0.1 µg/kg for dried products, and 0.0125 µg/L for ready-to-use liquid products.\n\nThis proposal follows large-scale recalls of infant formula between December 2025 and May 2026 due to cereulide toxin contamination.\n\nCompetent authorities of countries that are members of the World Trade Organization (WTO) can comment on the EU’s proposal until 12 January 2027.",
+  "impacted_products": "Infant formulae, follow-on formulae, and foods for special medical purposes intended for infants",
+  "what_changing": "The European Union (EU) has notified the World Trade Organization Sanitary and Phytosanitary Measures (WTO SPS) Committee of proposed new maximum limits for cereulide toxin in infant formula, follow-on formula, and foods for special medical purposes intended for infants (G/SPS/N/EU/990). The proposed maximum limits are set out in Table 1.\n\nThe new Regulation will update the existing Regulation (EC) No 2073/2005 on microbiological criteria for foodstuffs.\n\nThe new criteria will apply to products placed on the EU market throughout their shelf life.",
+  "why": "Cereulide is a heat-resistant toxin produced by certain strains of Bacillus cereus . It can remain in food even after pasteurisation or sterilisation. Contamination may result from inadequate hygiene or temperature control during manufacturing, or from contaminated ingredients.\n\nInfants are particularly vulnerable to cereulide exposure, which can cause severe vomiting, dehydration, and other serious health complications.\n\nBetween December 2025 and May 2026, cereulide contamination triggered large-scale recalls of infant formula products in several EU Member States and non-EU countries.\n\nThe European Food Safety Authority has established an acute reference dose of 0.014 µg/kg body weight for infants ( EFSA 2026 ). The proposed maximum limits aim to ensure a high level of protection and prevent further similar contamination incidents.",
+  "timeline": "The Regulation is expected to apply from the second quarter of 2027.",
+  "actions": "Competent authorities of countries that are members of the WTO can submit comments on the EU’s proposal by emailing the EU SPS Enquiry Point until 12 January 2027 (G/SPS/N/EU/990) .",
+  "background": "Regulation 2073/2005 sets microbiological criteria (food safety and process hygiene) for foodstuffs, as well as rules for sampling and preparing test samples.",
+  "resources": "EFSA (2026) Rapid risk assessment on acute reference dose (ARfD) of cereulide in infants and information on acute consumption of infant formulae . EFSA Journal, 24(1): e9941. Commission Regulation (EC) No 2073/2005 on microbiological criteria for foodstuffs.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/eli/reg/2005/2073/oj/eng"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2005/2073/oj/eng",
+  "detail_fetched_at": "2026-12-02T01:06:16.383294+00:00",
+  "title_fr": "Limites maximales pour la céréulide dans les aliments destinés aux nourrissons",
+  "summary_fr": "L'UE va fixer des limites maximales pour la toxine céréulide dans les aliments destinés aux nourrissons à la suite d'une contamination généralisée et de rappels…",
+  "impacted_products_fr": "Préparations pour nourrissons, préparations de suite et aliments destinés à des fins médicales spéciales pour nourrissons",
+  "translated_at": "2026-12-02T01:06:20.615353+00:00"
+}
