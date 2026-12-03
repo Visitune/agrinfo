@@ -1,0 +1,31 @@
+{
+  "id": "maximum-residue-levels-for-spinosad",
+  "title": "Maximum residue levels for spinosad",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-spinosad/",
+  "pub_date": "2022-11-30",
+  "revised_date": "Nov. 25, 2026",
+  "regulation": "",
+  "summary": "EU to raise MRLs for spinosad in teas from January 2027",
+  "tags": [
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-03T06:08:52.187235+00:00",
+  "update": "The European Union (EU) will increase the maximum residue level (MRL) for spinosad in teas from 0.1 to 10 mg/kg, in line with Codex Alimentarius MRLs.",
+  "impacted_products": "Teas",
+  "what_changing": "The MRL for spinosad in teas will be raised from the limit of determination (LOD) 0.1 to 10 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
+  "why": "The MRL for spinosad in teas will be aligned with the Codex Alimentarius Commission maximum residue limit (CXL). The European Food Safety Authority did not identify risks to consumers at this level ( EFSA 2025 ).",
+  "timeline": "The new MRLs are expected to apply from January 2027 .",
+  "actions": "",
+  "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database .",
+  "resources": "EFSA (2025) Scientific support for preparing an EU position in the 56th Session of the Codex Committee on Pesticide Residues (CCPR) . EFSA Journal, 23(10): e9640.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
+  "detail_fetched_at": "2026-12-03T06:09:37.265105+00:00",
+  "title_fr": "Limites maximales de résidus pour le spinosad",
+  "summary_fr": "L’UE va relever les LMR pour le spinosad dans les thés à partir de janvier 2027",
+  "impacted_products_fr": "Thé",
+  "translated_at": "2026-12-03T06:09:40.465893+00:00"
+}
