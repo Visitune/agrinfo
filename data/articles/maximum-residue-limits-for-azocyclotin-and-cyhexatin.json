@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-04T14:17:17.993280+00:00",
+  "fetched_at": "2026-12-05T15:09:57.613923+00:00",
   "update": "The EU will reduce the MRLs for azocyclotin and cyhexatin (sum of azocyclotin and cyhexatin expressed as cyhexatin) on apples, oranges, and wine grapes.\n\nThe EU will also reduce the current LODs on bulb vegetables, and increase the LOD on honey and other apiculture products from 0.01 to 0.05 mg/kg.\n\nThe changes are summarised in Table 1.",
   "impacted_products": "",
   "what_changing": "The EU proposes to reduce the MRLs for the combined residues of azocyclotin and cyhexatin (reported as cyhexatin equivalents) on apples, oranges, and wine grapes.\n\nThe EU also proposes to reduce the current LODs on bulb vegetables, and to increase the LOD in honey and other apiculture products from 0.01 to 0.05 mg/kg.\n\nThe proposed changes are summarised in Table 1.",
@@ -24,5 +24,8 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-04T14:17:35.590337+00:00"
+  "detail_fetched_at": "2026-12-05T15:10:48.006319+00:00",
+  "title_fr": "Limites maximales de résidus pour l’azocyclotin et le cyhexatin",
+  "summary_fr": "L’UE va réduire les LMR pour l’azocyclotin et le cyhexatine sur les pommes, les oranges et les raisins à 0,01 mg/kg",
+  "translated_at": "2026-12-05T15:10:50.343380+00:00"
 }

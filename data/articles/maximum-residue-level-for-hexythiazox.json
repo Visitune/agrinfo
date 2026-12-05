@@ -9,7 +9,7 @@
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-04T14:17:17.405275+00:00",
+  "fetched_at": "2026-12-05T15:09:56.947783+00:00",
   "update": "The European Union (EU) will increase the maximum residue levels (MRLs) for hexythiazox in hops from 3 to 20 mg/kg, and in birds’ eggs from 0.01 to 0.05 mg/kg, in line with Codex Alimentarius MRLs.",
   "impacted_products": "Hops, birds’ eggs",
   "what_changing": "The MRL for hexythiazox in hops will be raised from 3 mg/kg to 20 mg/kg.\n\nThe MRL for hexythiazox in birds’ eggs will be raised from the limit of determination (LOD) of 0.01 mg/kg to 0.05 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
@@ -24,5 +24,9 @@
     "https://eur-lex.europa.eu/eli/reg/2025/1305/oj/eng"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-04T14:17:30.589025+00:00"
+  "detail_fetched_at": "2026-12-05T15:10:33.549656+00:00",
+  "title_fr": "Limite maximale de résidus pour l'hexythiazox",
+  "summary_fr": "L’UE va relever les LMR pour l’hexythiazox dans le houblon et les œufs d’oiseaux à partir de janvier 2027",
+  "impacted_products_fr": "Houblon, œufs d’oiseaux",
+  "translated_at": "2026-12-05T15:10:36.846555+00:00"
 }

@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-04T14:17:17.993562+00:00",
+  "fetched_at": "2026-12-05T15:09:57.613474+00:00",
   "update": "The European Union (EU) will increase the maximum residue level (MRL) for milbemectin on sweet cherries.",
   "impacted_products": "Cherries (sweet)",
   "what_changing": "The EU will increase the MRL for milbemectin on sweet cherries from the limit of determination (LOD) of 0.02 to 0.2 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
@@ -24,5 +24,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-04T14:17:36.553868+00:00"
+  "detail_fetched_at": "2026-12-05T15:10:44.415297+00:00",
+  "title_fr": "Limites maximales de résidus pour la milbémectine",
+  "summary_fr": "L'UE va augmenter la LMR pour la milbémectine sur les cerises",
+  "impacted_products_fr": "Cerisiers - Doux",
+  "translated_at": "2026-12-05T15:10:47.319730+00:00"
 }

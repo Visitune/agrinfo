@@ -1,36 +1,36 @@
 {
   "total": 61,
   "articles": [
-    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
-    "tariff-suspensions-on-certain-agricultural-products-2027",
     "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
+    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
+    "tariff-suspensions-on-certain-agricultural-products-2027",
     "maximum-residue-levels-for-etofenprox",
+    "maximum-residue-levels-for-fenpropidin",
     "tariff-quotas-on-certain-agricultural-products-2027",
     "pesticide-residues-in-foods-for-infants-and-young-children",
-    "maximum-residue-levels-for-fenpropidin",
     "maximum-residue-levels-for-azoxystrobin",
     "maximum-residue-level-for-hexythiazox",
     "maximum-residue-levels-for-spinosad",
     "processing-aids-for-yeast-fermentation-in-reduced-sugar-fruit-juices",
-    "maximum-residue-levels-for-dicofol",
-    "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
     "maximum-residue-levels-for-milbemectin",
+    "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
     "maximum-residue-levels-for-diazinon",
+    "maximum-residue-levels-for-dicofol",
     "eu-procedure-on-temporary-derogations-to-import-plants-and-plant-products",
-    "maximum-residue-level-for-mepiquat",
+    "maximum-residue-levels-for-chlorfenapyr",
     "eu-vision-2040-for-fisheries-and-aquaculture",
     "voluntary-use-by-non-eu-countries-of-the-electronic-system-for-agricultural-non-customs-formalities-elan",
     "eu-vision-2040-for-fisheries-and-aquaculture",
     "eu-rules-on-recycled-plastic-used-in-food-packaging-updates-and-clarifications",
-    "food-contact-materials-authorised-substances",
     "maximum-residue-levels-for-maleic-hydrazide",
-    "bivalve-molluscs-hygiene-requirements",
-    "maximum-residue-levels-for-folpet",
+    "food-contact-materials-authorised-substances",
     "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
+    "maximum-residue-levels-for-folpet",
     "list-of-union-quarantine-pests-and-plant-health-import-requirements",
+    "bivalve-molluscs-hygiene-requirements",
     "the-elan-data-model",
-    "maximum-residue-levels-for-fenarimol"
+    "maximum-residue-levels-for-endosulfan"
   ],
   "publications": [
     "eu_rules_on_recycled_plastic-implications_africa_pdf",
@@ -65,5 +65,5 @@
     "impacts_regulatory_change_europe_middle_east_2024_pdf",
     "impacts_regulatory_change_asia_2024_pdf"
   ],
-  "fetched_at": "2026-12-04T14:17:56.438854+00:00"
+  "fetched_at": "2026-12-05T15:11:45.923968+00:00"
 }
