@@ -11,7 +11,7 @@
     "Trade",
     "Trade policy"
   ],
-  "fetched_at": "2026-12-05T15:09:56.946419+00:00",
+  "fetched_at": "2026-12-06T15:10:44.392042+00:00",
   "update": "The European Union (EU) is proposing to open duty-free quotas for two agricultural products:\n\nmushrooms of the species Auricularia polytricha : 700 tons at zero duty refined microbial oil (used in products other than animal feed): 500 tons at zero duty.\n\nThe quotas are designed to ensure an adequate supply of these mushrooms and refined microbial oil for EU manufacturers.",
   "impacted_products": "Mushrooms (Auricularia polytricha), refined microbial oil",
   "what_changing": "The EU is proposing to open autonomous tariff quotas in 2027 for the following agricultural products:\n\nmushrooms of the species Auricularia polytricha refined microbial oil used in the manufacture of products other than animal feed.\n\nFurther details are set out in Table 1.\n\nThese products are intended for further processing rather than direct sale on the EU market.",
@@ -26,9 +26,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R2283&qid=1704287164531"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0613",
-  "detail_fetched_at": "2026-12-05T15:10:22.780493+00:00",
-  "title_fr": "Contingents tarifaires sur certains produits agricoles – 2027",
+  "detail_fetched_at": "2026-12-06T15:11:18.741572+00:00",
+  "title_fr": "Contingents tarifaires pour certains produits agricoles – 2027",
   "summary_fr": "L’UE propose des contingents tarifaires à droit nul pour certains champignons et pour l’huile microbienne à compter du 1er janvier 2027",
   "impacted_products_fr": "Champignons (Auricularia polytricha), huile microbienne raffinée",
-  "translated_at": "2026-12-05T15:10:26.082959+00:00"
+  "translated_at": "2026-12-06T15:11:22.632415+00:00"
 }
