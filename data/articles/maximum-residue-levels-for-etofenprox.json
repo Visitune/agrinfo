@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-06T15:10:44.390747+00:00",
+  "fetched_at": "2026-12-07T18:21:46.840329+00:00",
   "update": "The MRLs for etofenprox in rice and some animal products will be raised from January 2027 in line with Codex Alimentarius MRLs, as summarised in Table 1.",
   "impacted_products": "Rice, products of animal origin (swine, cattle, sheep, goat, horse, poultry, other farmed terrestrial animals, milk)",
   "what_changing": "The MRLs for etofenprox in rice and certain animal products will be raised as summarised in Table 1.",
@@ -24,9 +24,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-06T15:11:06.138986+00:00",
-  "title_fr": "Limites maximales de résidus pour l'étofenprox",
-  "summary_fr": "L’UE va relever les LMR de l’étofenprox sur le riz et certains produits animaux à partir de janvier 2027",
-  "impacted_products_fr": "Riz, produits d'origine animale (porcins, bovins, ovins, caprins, équidés, volailles, autres animaux terrestres d'élevage, lait)",
-  "translated_at": "2026-12-06T15:11:10.259414+00:00"
+  "detail_fetched_at": "2026-12-07T18:22:12.783708+00:00",
+  "title_fr": "Limites maximales de résidus pour l’étofénprox",
+  "summary_fr": "L’UE va relever les LMR d’étofenprox sur le riz et certains produits animaux à partir de janvier 2027",
+  "impacted_products_fr": "Riz, produits d’origine animale (porcins, bovins, ovins, caprins, chevaux, volailles, autres animaux terrestres d’élevage, lait)",
+  "translated_at": "2026-12-07T18:22:16.380035+00:00"
 }
