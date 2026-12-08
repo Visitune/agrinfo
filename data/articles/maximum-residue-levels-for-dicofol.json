@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-07T18:21:47.715884+00:00",
+  "fetched_at": "2026-12-08T17:37:03.094621+00:00",
   "update": "Because the European Food Safety Authority was unable to complete a risk assessment of dicofol due to a lack of relevant data, the European Union (EU) will reduce the maximum residue levels (MRLs) for this pesticide to the limit of determination (LOD) in or on several products, with melons, cotton seeds, teas, hops, and poultry products being the most impacted (see Table 1). Dicofol has never been approved for use within the EU.\n\nThe EU will also reduce the current LODs on some other products.",
   "impacted_products": "",
   "what_changing": "The EU will reduce the MRLs for dicofol as summarised in Table 1.",
@@ -24,8 +24,8 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-07T18:22:40.803527+00:00",
+  "detail_fetched_at": "2026-12-08T17:37:52.507449+00:00",
   "title_fr": "Limites maximales de résidus pour le dicofol",
   "summary_fr": "L’UE va réduire les LMR pour le dicofol, ce qui aura des répercussions particulières sur les melons, les graines de coton, les thés, le houblon et la volaille…",
-  "translated_at": "2026-12-07T18:22:43.164291+00:00"
+  "translated_at": "2026-12-08T17:37:55.481080+00:00"
 }

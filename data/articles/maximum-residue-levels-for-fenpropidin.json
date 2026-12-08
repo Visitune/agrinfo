@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-07T18:21:46.840112+00:00",
+  "fetched_at": "2026-12-08T17:37:02.375883+00:00",
   "update": "The European Union (EU) will raise the maximum residue levels (MRLs) for fenpropidin in some animal products from January 2027, as summarised in Table 1. The European Food Safety Authority has concluded that the proposed MRLs are acceptable for consumer safety.",
   "impacted_products": "",
   "what_changing": "The EU will raise the MRLs for fenpropidin in certain animal products as summarised in Table 1.",
@@ -24,8 +24,8 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-07T18:22:09.648150+00:00",
+  "detail_fetched_at": "2026-12-08T17:37:20.641518+00:00",
   "title_fr": "Limites maximales de résidus pour la fenpropidine",
-  "summary_fr": "L’UE va relever les LMR pour la fenpropidine dans certains produits animaux à partir de janvier 2027",
-  "translated_at": "2026-12-07T18:22:12.116201+00:00"
+  "summary_fr": "L’UE va relever les LMR de la fenpropidine dans certains produits animaux à partir de janvier 2027",
+  "translated_at": "2026-12-08T17:37:22.856546+00:00"
 }

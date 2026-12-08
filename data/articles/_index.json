@@ -1,8 +1,8 @@
 {
   "total": 61,
   "articles": [
-    "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "tariff-suspensions-on-certain-agricultural-products-2027",
+    "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "official-veterinarians-treatment-of-meat-containing-medicine-residues",
     "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
     "maximum-residue-levels-for-fenpropidin",
@@ -11,25 +11,25 @@
     "tariff-quotas-on-certain-agricultural-products-2027",
     "maximum-residue-level-for-hexythiazox",
     "maximum-residue-levels-for-azoxystrobin",
-    "maximum-residue-levels-for-spinosad",
+    "maximum-residue-level-for-hexythiazox",
     "processing-aids-for-yeast-fermentation-in-reduced-sugar-fruit-juices",
-    "maximum-residue-levels-for-dicofol",
     "maximum-residue-levels-for-milbemectin",
+    "maximum-residue-levels-for-dicofol",
     "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
     "maximum-residue-levels-for-diazinon",
     "eu-procedure-on-temporary-derogations-to-import-plants-and-plant-products",
     "eu-vision-2040-for-fisheries-and-aquaculture",
-    "maximum-residue-levels-for-chlorfenapyr",
     "voluntary-use-by-non-eu-countries-of-the-electronic-system-for-agricultural-non-customs-formalities-elan",
+    "maximum-residue-level-for-mepiquat",
     "voluntary-use-by-non-eu-countries-of-the-electronic-system-for-agricultural-non-customs-formalities-elan",
     "eu-rules-on-recycled-plastic-used-in-food-packaging-updates-and-clarifications",
-    "food-contact-materials-authorised-substances",
     "maximum-residue-levels-for-maleic-hydrazide",
-    "bivalve-molluscs-hygiene-requirements",
+    "food-contact-materials-authorised-substances",
     "maximum-residue-levels-for-folpet",
-    "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
-    "the-elan-data-model",
     "list-of-union-quarantine-pests-and-plant-health-import-requirements",
+    "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
+    "bivalve-molluscs-hygiene-requirements",
+    "the-elan-data-model",
     "maximum-residue-levels-for-fenarimol"
   ],
   "publications": [
@@ -65,5 +65,5 @@
     "impacts_regulatory_change_europe_middle_east_2024_pdf",
     "impacts_regulatory_change_asia_2024_pdf"
   ],
-  "fetched_at": "2026-12-07T18:23:46.076038+00:00"
+  "fetched_at": "2026-12-08T17:38:49.858264+00:00"
 }

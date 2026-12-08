@@ -10,7 +10,7 @@
     "Food safety",
     "Veterinary residues"
   ],
-  "fetched_at": "2026-12-07T18:21:46.839108+00:00",
+  "fetched_at": "2026-12-08T17:37:02.373963+00:00",
   "update": "When farm animals are treated with medicines, farmers must wait for a specific period (called the withdrawal period) before sending them for slaughter. This ensures that no medicine residues remain in the meat.\n\nThis new Regulation clarifies how meat and other parts of an animal must be handled if an official veterinarian finds that this withdrawal period has not been respected. The products must be declared unfit for human consumption and must not enter the food chain or the animal feed chain.\n\nIf meat from non-compliant animals has been mixed with other meat and cannot be separated, the competent authorities can restrict its sale, require more checks, increase inspections, or order its withdrawal or destruction.\n\nThe Regulation also requires cooperation between EU Member States when non-compliant products come from another country, ensuring a more consistent approach across Europe.",
   "impacted_products": "Farmed animals slaughtered for food production",
   "what_changing": "When farmed animals for meat production are treated with medicines, operators must wait a certain period of time, the “withdrawal period” indicated in the label of the medicine, before sending the animal for slaughter. This is to ensure that there are no residues of the medicine in the meat.\n\nSometimes, when performing the ante-mortem or post-mortem inspection, official veterinarians at the slaughterhouse identify that the withdrawal period has not been respected.\n\nUnder previous rules, the veterinarian must separate compliant and non-compliant animals to ensure that non-compliant animals do not enter the food chain.\n\nThe new Regulation clarifies how official veterinarians must treat meat from non-compliant animals. It establishes that meat from non-compliant animals (or any other part of the animal, such as offal) must be declared unfit for human consumption and classified as Category 2 material according to Regulation 1069/2009 , meaning that it cannot enter either the food chain or the feed chain, and it must be disposed of as an animal by-product.\n\nIf meat from non-compliant animals has been mixed with meat from compliant animals, the risks must be assessed and the competent authority may:\n\nrestrict or prohibit placing products on the market order the operator to increase self-checks intensify official controls order a recall, withdrawal, or destruction.",
@@ -28,9 +28,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010R0037"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2026/2408/oj/eng",
-  "detail_fetched_at": "2026-12-07T18:21:58.214435+00:00",
+  "detail_fetched_at": "2026-12-08T17:37:12.568866+00:00",
   "title_fr": "Traitement par les vétérinaires officiels des viandes contenant des résidus de médicaments",
   "summary_fr": "L’UE précise que lorsque le délai d’attente d’un médicament n’a pas été respecté, les produits issus d’animaux d’élevage…",
   "impacted_products_fr": "Animaux d’élevage abattus pour la production alimentaire",
-  "translated_at": "2026-12-07T18:22:02.943593+00:00"
+  "translated_at": "2026-12-08T17:37:16.000366+00:00"
 }

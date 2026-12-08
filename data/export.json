@@ -101,7 +101,7 @@
    "regulation": "",
    "summary": "EU to set maximum limits for cereulide toxin in foods for infants following widespread contamination and recalls …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.839882+00:00",
+   "fetched_at": "2026-12-08T17:37:02.375442+00:00",
    "impacted_products": "Infant formulae, follow-on formulae, and foods for special medical purposes intended for infants",
    "what_changing": "The European Union (EU) has notified the World Trade Organization Sanitary and Phytosanitary Measures (WTO SPS) Committee of proposed new maximum limits for cereulide toxin in infant formula, follow-on formula, and foods for special medical purposes intended for infants (G/SPS/N/EU/990). The proposed maximum limits are set out in Table 1.\n\nThe new Regulation will update the existing Regulation (EC) No 2073/2005 on microbiological criteria for foodstuffs.\n\nThe new criteria will apply to products placed on the EU market throughout their shelf life.",
    "why": "Cereulide is a heat-resistant toxin produced by certain strains of Bacillus cereus . It can remain in food even after pasteurisation or sterilisation. Contamination may result from inadequate hygiene or temperature control during manufacturing, or from contaminated ingredients.\n\nInfants are particularly vulnerable to cereulide exposure, which can cause severe vomiting, dehydration, and other serious health complications.\n\nBetween December 2025 and May 2026, cereulide contamination triggered large-scale recalls of infant formula products in several EU Member States and non-EU countries.\n\nThe European Food Safety Authority has established an acute reference dose of 0.014 µg/kg body weight for infants ( EFSA 2026 ). The proposed maximum limits aim to ensure a high level of protection and prevent further similar contamination incidents.",
@@ -110,13 +110,13 @@
    "background": "Regulation 2073/2005 sets microbiological criteria (food safety and process hygiene) for foodstuffs, as well as rules for sampling and preparing test samples.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2005/2073/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:22:03.463597+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:16.430538+00:00",
    "title_fr": "Limites maximales pour la céréulide dans les aliments destinés aux nourrissons",
    "summary_fr": "L'UE va fixer des limites maximales pour la toxine céréulide dans les aliments destinés aux nourrissons à la suite d'une contamination généralisée et de rappels…",
    "impacted_products_fr": "Préparations pour nourrissons, préparations de suite et aliments destinés à des fins médicales spéciales pour nourrissons",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:09.108024+00:00",
+   "translated_at": "2026-12-08T17:37:20.140244+00:00",
    "tags": [
     "Food safety"
    ]
@@ -406,7 +406,7 @@
    "regulation": "2026/2408",
    "summary": "EU clarifies that where the withdrawal period of a medicine was not respected, products from farmed animals …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.839108+00:00",
+   "fetched_at": "2026-12-08T17:37:02.373963+00:00",
    "impacted_products": "Farmed animals slaughtered for food production",
    "what_changing": "When farmed animals for meat production are treated with medicines, operators must wait a certain period of time, the “withdrawal period” indicated in the label of the medicine, before sending the animal for slaughter. This is to ensure that there are no residues of the medicine in the meat.\n\nSometimes, when performing the ante-mortem or post-mortem inspection, official veterinarians at the slaughterhouse identify that the withdrawal period has not been respected.\n\nUnder previous rules, the veterinarian must separate compliant and non-compliant animals to ensure that non-compliant animals do not enter the food chain.\n\nThe new Regulation clarifies how official veterinarians must treat meat from non-compliant animals. It establishes that meat from non-compliant animals (or any other part of the animal, such as offal) must be declared unfit for human consumption and classified as Category 2 material according to Regulation 1069/2009 , meaning that it cannot enter either the food chain or the feed chain, and it must be disposed of as an animal by-product.\n\nIf meat from non-compliant animals has been mixed with meat from compliant animals, the risks must be assessed and the competent authority may:\n\nrestrict or prohibit placing products on the market order the operator to increase self-checks intensify official controls order a recall, withdrawal, or destruction.",
    "why": "Official veterinarians across Europe have not been taking a uniform approach towards treating meat from slaughtered animals where the withdrawal period of a medicine has not been respected.",
@@ -415,13 +415,13 @@
    "background": "The Official Controls Regulation ( 2017/625 ) states that at any stage of production, processing, and distribution, competent authorities have to perform official controls on residues of relevant substances in food and feed (including substances to be used in food contact materials, contaminants, and non-authorised, prohibited, and undesirable substances).\n\nRegulation 2022/2292 supplements the Official Controls Regulation regarding specific public health requirements for food-producing animals and animal products exported to the EU.\n\nRegulation 37/2010 sets maximum residue levels (MRLs) of pharmacologically active substances in foodstuffs of animal origin.\n\nRegulation 2019/2090 supplements the Official Controls Regulation regarding non-compliance with EU rules on residues of pharmacologically active substances from veterinary medicines or feed additives.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2026/2408/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:21:58.214435+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:12.568866+00:00",
    "title_fr": "Traitement par les vétérinaires officiels des viandes contenant des résidus de médicaments",
    "summary_fr": "L’UE précise que lorsque le délai d’attente d’un médicament n’a pas été respecté, les produits issus d’animaux d’élevage…",
    "impacted_products_fr": "Animaux d’élevage abattus pour la production alimentaire",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:02.943593+00:00",
+   "translated_at": "2026-12-08T17:37:16.000366+00:00",
    "tags": [
     "Food safety",
     "Veterinary residues"
@@ -436,7 +436,7 @@
    "regulation": "",
    "summary": "EU proposes import duty suspensions or reductions on a range of agricultural products",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.838856+00:00",
+   "fetched_at": "2026-12-08T17:37:02.372854+00:00",
    "impacted_products": "Bamboo shoots, mushrooms, dates, oils, glass noodles, papaya and guava purées, blanched vine leaves, acai berries, acai and acerola juice concentrate, soya and casein proteins",
    "what_changing": "In 2027, the European Commission proposes to partially or totally suspend import tariffs on the agricultural products set out in Table 1.",
    "why": "For raw materials that are not produced in sufficient quantities within the European Union (EU) to adequately supply the European food industry, the EU can remove or reduce standard import tariffs. In this way, the EU aims to prevent disturbances to its markets.",
@@ -445,13 +445,13 @@
    "background": "The European Commission and EU Member States review and update suspensions of Common Customs Tariff duties every 6 months to respond to EU industry needs for access to sufficient raw materials. EU Member States submit requests to suspend or reinstate duties, which are examined by the European Commission.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026PC0612&qid=1795536190598",
-   "detail_fetched_at": "2026-12-07T18:21:53.495371+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:05.272255+00:00",
    "title_fr": "Suspensions tarifaires sur certains produits agricoles – 2027",
-   "summary_fr": "L'UE propose des suspensions ou des réductions des droits d'importation sur une série de produits agricoles",
+   "summary_fr": "L’UE propose des suspensions ou des réductions des droits d’importation sur une série de produits agricoles",
    "impacted_products_fr": "Pousses de bambou, champignons, dattes, huiles, vermicelles de verre, purées de papaye et de goyave, feuilles de vigne blanchies, baies d'açaï, concentré de jus d'açaï et d'acérola, protéines de soja et de caséine",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:21:57.651447+00:00",
+   "translated_at": "2026-12-08T17:37:08.931584+00:00",
    "tags": [
     "Tariffs & quotas"
    ]
@@ -465,7 +465,7 @@
    "regulation": "2026/2027, 2026/2061, 2026/20…",
    "summary": "EU authorises and reauthorises certain feed additives",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.838528+00:00",
+   "fetched_at": "2026-12-08T17:37:02.373472+00:00",
    "impacted_products": "",
    "what_changing": "",
    "why": "Applications for the above authorisations and reauthorisations were submitted and considered by the Reference Laboratory set up by the Feed Additives Regulation 1831/2003 .",
@@ -474,13 +474,13 @@
    "background": "The procedure for authorising the placing on the market and use of feed additives is set out in Regulation 1831/2003 . For the latest updates on feed additives see the EU Feed Additives register.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/91/corrigendum/2026-08-11/oj",
-   "detail_fetched_at": "2026-12-07T18:21:49.969677+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:09.720820+00:00",
    "title_fr": "Additifs pour l'alimentation animale : autorisations, renouvellements d'autorisations et modifications de septembre à octobre 2026",
    "summary_fr": "L'UE autorise et renouvelle l'autorisation de certains additifs pour l'alimentation animale",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:21:52.724208+00:00",
+   "translated_at": "2026-12-08T17:37:11.878155+00:00",
    "tags": [
     "Feed additives",
     "Feed safety"
@@ -495,7 +495,7 @@
    "regulation": "",
    "summary": "EU to raise etofenprox MRLs on rice and some animal products from January 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.840329+00:00",
+   "fetched_at": "2026-12-08T17:37:02.376341+00:00",
    "impacted_products": "Rice, products of animal origin (swine, cattle, sheep, goat, horse, poultry, other farmed terrestrial animals, milk)",
    "what_changing": "The MRLs for etofenprox in rice and certain animal products will be raised as summarised in Table 1.",
    "why": "The EU is aligning the MRLs for etofenprox with the Codex Maximum Residue Limits (CXLs), which the European Food Safety Authority has concluded are acceptable for consumer safety ( CAC 2025 ; EFSA 2025 ).",
@@ -504,13 +504,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:12.783708+00:00",
-   "title_fr": "Limites maximales de résidus pour l’étofénprox",
-   "summary_fr": "L’UE va relever les LMR d’étofenprox sur le riz et certains produits animaux à partir de janvier 2027",
-   "impacted_products_fr": "Riz, produits d’origine animale (porcins, bovins, ovins, caprins, chevaux, volailles, autres animaux terrestres d’élevage, lait)",
+   "detail_fetched_at": "2026-12-08T17:37:23.447209+00:00",
+   "title_fr": "Limites maximales de résidus pour l’étofenprox",
+   "summary_fr": "L’UE va relever les LMR de l’étofenprox sur le riz et certains produits animaux à partir de janvier 2027",
+   "impacted_products_fr": "Riz, produits d’origine animale (porcins, bovins, ovins, caprins, équidés, volailles, autres animaux terrestres d’élevage, lait)",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:16.380035+00:00",
+   "translated_at": "2026-12-08T17:37:27.081393+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -525,7 +525,7 @@
    "regulation": "",
    "summary": "EU to raise MRLs for fenpropidin in some animal products from January 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.840112+00:00",
+   "fetched_at": "2026-12-08T17:37:02.375883+00:00",
    "impacted_products": "",
    "what_changing": "The EU will raise the MRLs for fenpropidin in certain animal products as summarised in Table 1.",
    "why": "The MRLs for fenpropidin are being aligned with the Codex maximum residue limits (CXLs), which the European Food Safety Authority has concluded are acceptable for consumer safety ( CAC 2025 , EFSA 2025 ).",
@@ -534,13 +534,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:09.648150+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:20.641518+00:00",
    "title_fr": "Limites maximales de résidus pour la fenpropidine",
-   "summary_fr": "L’UE va relever les LMR pour la fenpropidine dans certains produits animaux à partir de janvier 2027",
+   "summary_fr": "L’UE va relever les LMR de la fenpropidine dans certains produits animaux à partir de janvier 2027",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:12.116201+00:00",
+   "translated_at": "2026-12-08T17:37:22.856546+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -555,7 +555,7 @@
    "regulation": "",
    "summary": "EU proposes zero-duty tariff quotas for certain mushrooms and microbial oil from 1 January 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.840748+00:00",
+   "fetched_at": "2026-12-08T17:37:02.377232+00:00",
    "impacted_products": "Mushrooms (Auricularia polytricha), refined microbial oil",
    "what_changing": "The EU is proposing to open autonomous tariff quotas in 2027 for the following agricultural products:\n\nmushrooms of the species Auricularia polytricha refined microbial oil used in the manufacture of products other than animal feed.\n\nFurther details are set out in Table 1.\n\nThese products are intended for further processing rather than direct sale on the EU market.",
    "why": "The EU opens “autonomous” quotas (quotas not required by international trade obligations) to ensure an adequate supply of raw materials that are not produced in sufficient quantities within the EU to meet the needs of its food and non-food industries. By reducing or removing import duties and opening tariff quotas, the EU aims to facilitate imports, support domestic industry, and prevent disruptions to the EU market.",
@@ -564,13 +564,13 @@
    "background": "The EU reviews and updates its autonomous tariff quotas every 6 months to respond to EU industry needs for access to sufficient raw materials. EU Member States submit requests to open, amend, or close quotas, which are then examined by the European Commission.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52026PC0613",
-   "detail_fetched_at": "2026-12-07T18:22:21.467818+00:00",
-   "title_fr": "Contingents tarifaires sur certains produits agricoles – 2027",
+   "detail_fetched_at": "2026-12-08T17:37:31.483445+00:00",
+   "title_fr": "Contingents tarifaires pour certains produits agricoles – 2027",
    "summary_fr": "L’UE propose des contingents tarifaires à droit nul pour certains champignons et pour l’huile microbienne à compter du 1er janvier 2027",
    "impacted_products_fr": "Champignons (Auricularia polytricha), huile microbienne raffinée",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:25.090025+00:00",
+   "translated_at": "2026-12-08T17:37:34.835082+00:00",
    "tags": [
     "Tariffs & quotas",
     "Trade",
@@ -586,7 +586,7 @@
    "regulation": "",
    "summary": "EU to lower residue levels for haloxyfop and endrin in foods for infants and young children from …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.840537+00:00",
+   "fetched_at": "2026-12-08T17:37:02.376775+00:00",
    "impacted_products": "Infant formula and follow-on formula, and food for special medical purposes developed to satisfy the nutritional requirements of infants and young children.",
    "what_changing": "Certain pesticides cannot be used on crops that are used to produce foods for infants and young children. Under current rules, residues of these substances in such foods must not exceed 0.003 mg/kg.\n\nThe European Commission proposes to lower this level for two of the prohibited pesticides, haloxyfop and endrin, in infant formula and follow-on formula, and food for special medical purposes for infants and young children.\n\nThe proposed new levels are:\n\nendrin: 0.001 mg/kg haloxyfop: 0.002 mg/kg.\n\nThe proposed changes will apply to Regulation 2016/127 on infant and follow-on formula, and Regulation 2016/128 on medical foods for infants and young children.",
    "why": "This change will align the EU rules for these infant foods with an assessment by the European Food Safety Authority ( EFSA 2018 ), and with the current MRLs for endrin and haloxyfop in cow’s milk (Regulation 396/2005 ).",
@@ -595,13 +595,13 @@
    "background": "Infants and young children, especially those with specific nutritional requirements for medical reasons, are a particularly vulnerable group. For this reason, the EU sets specific requirements regarding infant foods, including strict rules related to the use of pesticides on crops used in their production. There are three different mechanisms for regulating pesticide residues in infant formula and follow-on formula (Regulation 2016/127 ):\n\ngeneral limit : residues must not exceed 0.01 mg/kg per active substance. This applies to all pesticides except for those in Annexes IV and V (see below) lower limits for listed substances : strict limits apply to the substances specified in Annex IV prohibited substances : infant formula may not be produced from agricultural products grown with plant protection products containing the substances listed in Annex V, which include endrin and haloxyfop.\n\nFoods for special medical purposes are aimed at infants with a specific disease, disorder, or medical condition. These foods are developed specifically to satisfy certain nutritional needs and are therefore subject to requirements that are different to those for healthy infants (Regulation 2016/128 ).\n\nThe following pesticides cannot be used on crops used to produce infant formula and follow-on formula:\n\naldrin and dieldrin disulfoton endrin fensulfothion fentin haloxyfop heptachlor and trans-heptachlor epoxide hexachlorobenzene nitrofen omethoate terbufos.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2016/127/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:22:17.077416+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:27.459958+00:00",
    "title_fr": "Résidus de pesticides dans les aliments destinés aux nourrissons et aux jeunes enfants",
    "summary_fr": "L'UE va abaisser les teneurs en résidus d'haloxyfop et d'endrine dans les aliments destinés aux nourrissons et aux jeunes enfants à partir du …",
    "impacted_products_fr": "Préparations pour nourrissons et préparations de suite, ainsi qu’aliments destinés à des fins médicales spéciales élaborés pour répondre aux besoins nutritionnels des nourrissons et des jeunes enfants.",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:20.928934+00:00",
+   "translated_at": "2026-12-08T17:37:31.011550+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -616,7 +616,7 @@
    "regulation": "",
    "summary": "European Commission publishes instructions for the ELAN1L-TCDOC data model, which will be mandatory from 17 January 2028",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.480698+00:00",
+   "fetched_at": "2026-12-08T17:37:03.871810+00:00",
    "impacted_products": "",
    "what_changing": "The European Commission’s new Electronic Agricultural Non-customs formalities system (ELAN) will support the management and storage of the following non-customs documents required in the trade of agri-food products (Regulation 2025/1272 ):\n\ndocuments supporting imports into the EU under tariff rate quotas (Regulations 2020/761 , Annexes II–XII and 2020/1988 , Annex II) documents required for exports under sheepmeat and goatmeat tariff quotas (Regulation 2020/1988 , Art. 31) authenticity certificates for Basmati rice exports (Regulation 2023/2834 ).\n\nFrom January 2028 , authorities in the non-EU exporting country must either produce these documents directly in ELAN, or transmit them to ELAN from their own national electronic systems. See ELAN: Electronic system for Agricultural Non-customs formalities .\n\nThese documents must be issued by the relevant competent authorities using the ELAN1L-TCDOC data model (Regulation 2020/761 , Annex XIV.8).\n\nTo guide competent authorities, the European Commission has published instructions on how to use the ELAN1L-TCDOC data model. The instructions explain the type and format of information required in each column in the model, and clarify which information is mandatory or optional.",
    "why": "The EU is moving towards an electronic information exchange system linking all customs authorities and other relevant bodies within and outside the European Union. The new ELAN system will be connected with the EU Single Window Environment for Customs .",
@@ -625,13 +625,13 @@
    "background": "",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52026XC05558",
-   "detail_fetched_at": "2026-12-07T18:23:35.507783+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:44.364606+00:00",
    "title_fr": "Le modèle de données",
    "summary_fr": "La Commission européenne publie des instructions concernant le modèle de données ELAN1L-TCDOC, qui sera obligatoire à partir du 17 janvier 2028",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:37.851071+00:00",
+   "translated_at": "2026-12-08T17:38:46.496508+00:00",
    "tags": [
     "Tariffs & quotas",
     "Trade"
@@ -646,7 +646,7 @@
    "regulation": "2026/1829",
    "summary": "EU clarifies hygiene rules for bivalve molluscs, updates its registration document, and sets a mandatory date of …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.480087+00:00",
+   "fetched_at": "2026-12-08T17:37:03.871405+00:00",
    "impacted_products": "Live bivalve molluscs",
    "what_changing": "The EU has introduced the following changes relating to hygiene requirements for live bivalve molluscs, amending Regulation (EC) No 853/2004 .",
    "why": "The EU has amended the rules on identification marks to ensure that only molluscs fit for human consumption are put on the market. To improve the efficiency of official controls, the EU is gradually increasing the use of the electronic TRACES system for issuing documentation. As preparing to submit registration documents via TRACES may be complex, its use will only be mandatory from 19 November 2028.",
@@ -655,13 +655,13 @@
    "background": "The natural purification of live bivalve molluscs (such as mussels, oysters, and clams) is carried out in “relaying areas”, which are clearly marked sea, estuarine, or lagoon areas only used for the natural purification of molluscs. The production and relaying areas for live bivalve molluscs are classified by the EU competent authorities responsible for official controls (Regulation 2019/627 , Art. 52). The areas are classified as Class A, B, or C according to the level of faecal contamination:\n\nClass A: live bivalve molluscs may be collected for direct human consumption Class B: live bivalve molluscs must be purified to meet the EU requirements Class C: live bivalve molluscs can only meet EU requirements after relaying for a long period.\n\nAll live bivalve molluscs put on the EU market must meet the requirements in Regulation 853/2004 (Annex III, Section VII, Chapter V).",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02004R0853-20260507",
-   "detail_fetched_at": "2026-12-07T18:23:22.022918+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:41.163339+00:00",
    "title_fr": "Mollusques bivalves : exigences en matière d’hygiène",
    "summary_fr": "L'UE clarifie les règles d'hygiène applicables aux mollusques bivalves, met à jour son document d'enregistrement et fixe une date obligatoire de…",
    "impacted_products_fr": "Mollusques bivalves vivants",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:25.438986+00:00",
+   "translated_at": "2026-12-08T17:38:43.977317+00:00",
    "tags": [
     "Food safety",
     "Hygiene"
@@ -676,7 +676,7 @@
    "regulation": "",
    "summary": "Give feedback until 29 December 2026 on the EU’s updated list of Union quarantine pests and proposed …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.480889+00:00",
+   "fetched_at": "2026-12-08T17:37:03.870540+00:00",
    "impacted_products": "Peppers (Capsicum spp.), peaches, nectarines, pomegranates, citrus fruits (excluding lemons and limes), sweet oranges, grapevines, cut roses",
    "what_changing": "The EU has notified the World Trade Organization Sanitary and Phytosanitary Measures (WTO SPS) Committee of a new draft proposal updating the EU list of Union quarantine pests and plant health import requirements ( G/SPS/N/EU/987 ). The proposal includes amendments to Regulation 2019/2072 , which establishes the EU’s phytosanitary requirements for plants and plant products.\n\nThe main proposed changes relevant to agri-food products are as follows:",
    "why": "The EU regularly reviews its plant health rules to prevent harmful pests from entering and spreading in its territory. Scientific risk assessments, notably by the European Food Safety Authority (EFSA), and pest risk analyses developed by the European and Mediterranean Plant Protection Organization (EPPO), inform these decisions. The European Commission, together with the EU Member States, decide which pests are listed as Union quarantine pests in Regulation 2019/2072 and adjusts the import requirements accordingly, taking into account interceptions at EU borders.",
@@ -685,13 +685,13 @@
    "background": "The EU has specific phytosanitary rules to prevent the introduction of FCM ( Thaumatotibia leucotreta ) into the EU (Regulation 2019/2072 , Annex VII, 62). These requirements apply to peppers ( Capsicum spp.), peaches and nectarines ( Prunus persica ), pomegranates ( Punica granatum ), certain citrus fruits, and cut roses ( Rosa spp.) originating from countries of the African continent, the islands of Cabo Verde, Madagascar, Mauritius, Réunion, and Saint Helena, and Israel. Sweet oranges ( Citrus sinensis ) are subject to separate requirements, including cold treatment (Annex VII, 62.1).\n\nExporters must comply with one of several phytosanitary options, including production in pest free places or sites of production, or the application of an approved systems approach or post-harvest treatment.\n\nFor further information see Exporting fresh Capsicum to the EU , which includes measures against FCM, using fresh peppers as an example.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02019R2072-20261015&qid=1793712349204",
-   "detail_fetched_at": "2026-12-07T18:23:38.549773+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:33.465561+00:00",
    "title_fr": "Liste des organismes de quarantaine de l’Union et exigences phytosanitaires applicables aux importations",
-   "summary_fr": "Faites part de vos commentaires jusqu'au 29 décembre 2026 sur la liste actualisée des organismes de quarantaine de l'Union européenne et sur les propositions…",
+   "summary_fr": "Faites part de vos commentaires jusqu'au 29 décembre 2026 concernant la liste actualisée des organismes de quarantaine de l'Union européenne et les propositions…",
    "impacted_products_fr": "Poivrons (Capsicum spp.), pêches, nectarines, grenades, agrumes (à l'exclusion des citrons et des citrons verts), oranges douces, vignes, roses coupées",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:42.327898+00:00",
+   "translated_at": "2026-12-08T17:38:36.981476+00:00",
    "tags": [
     "Plant health",
     "Plant health certification"
@@ -706,7 +706,7 @@
    "regulation": "",
    "summary": "EU proposes updated CN codes for certain plant products that have additional EU phytosanitary requirements including some …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.480508+00:00",
+   "fetched_at": "2026-12-08T17:37:03.870942+00:00",
    "impacted_products": "Tomatoes, bananas, peaches, nectarines, Brussels sprouts, Solanum spp., melon pears, tree tomatoes",
    "what_changing": "Regulation 2019/2072 (Annexes VI to XIV) lists the plants and plant products whose introduction or movement within the European Union is prohibited (EU) or subject to special phytosanitary requirements. These are identified by specific customs codes – Combined Nomenclature (CN) codes – according to Regulation 2658/87.\n\nThe European Commission proposes to clarify that the special requirements in place to prevent the entry into the EU of the fruit fly Bactrocera latifrons apply to all Solanum fruits, including those exported under CN code 0810 90 75, such as melon pear ( S. muricatum ) and tree tomato ( S. betaceum ) .\n\nProposed updates to the CN codes also reflect recent changes in the customs classification of some products (including tomatoes, bananas, peaches and nectarines, and Brussels sprouts). The clarifications do not change the phytosanitary requirements for these products.\n\nTable 1 summarises the CN code changes relevant to agri-food products.",
    "why": "The EU aims to align the CN codes used in its plant health legislation with the latest updates to its customs nomenclature, to provide consistency across all EU laws. Clarifications regarding Solanum fruits aim to ensure that all such fruits meet the necessary phytosanitary import requirements.",
@@ -715,13 +715,13 @@
    "background": "In order to enter the EU, all living plant material (including entire plants, parts of plants, fruits, cut flowers, seeds, etc.) must be accompanied by a phytosanitary certificate issued by the exporting country’s competent authority. Only five fruits are exempt: pineapples, coconuts, durians, bananas, and dates (Regulation 2019/2072 , Annex XI, Part C).",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02019R2072-20261015&qid=1793712349204",
-   "detail_fetched_at": "2026-12-07T18:23:30.665028+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:37.390450+00:00",
    "title_fr": "Codes douaniers pour les produits végétaux qui doivent satisfaire aux exigences phytosanitaires de l’UE",
    "summary_fr": "L'UE propose des codes NC actualisés pour certains produits végétaux soumis à des exigences phytosanitaires supplémentaires de l'UE, notamment certains…",
    "impacted_products_fr": "Tomates, bananes, pêches, nectarines, choux de Bruxelles, Solanum spp., poires-melons, tomates en arbre",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:34.904524+00:00",
+   "translated_at": "2026-12-08T17:38:40.781331+00:00",
    "tags": [
     "Plant health",
     "Plant health certification"
@@ -1404,7 +1404,7 @@
    "regulation": "",
    "summary": "EU will increase the MRL for milbemectin on cherries",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.716093+00:00",
+   "fetched_at": "2026-12-08T17:37:03.094169+00:00",
    "impacted_products": "Cherries (sweet)",
    "what_changing": "The EU will increase the MRL for milbemectin on sweet cherries from the limit of determination (LOD) of 0.02 to 0.2 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
    "why": "Following an application for a change of this MRL by the producer of milbemectin, the European Food Safety Authority ( EFSA 2023 ) concluded that the proposed increase is unlikely to pose a risk to consumer health.",
@@ -1413,13 +1413,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:43.619776+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:48.898646+00:00",
    "title_fr": "Limites maximales de résidus pour la milbémectine",
    "summary_fr": "L'UE va augmenter la LMR pour la milbémectine sur les cerises",
    "impacted_products_fr": "Cerisiers - Doux",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:46.885345+00:00",
+   "translated_at": "2026-12-08T17:37:51.718897+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -1522,7 +1522,7 @@
    "regulation": "2026/2389",
    "summary": "Documents submitted to ELAN on a voluntary basis will have legal value during the transitional period",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.479145+00:00",
+   "fetched_at": "2026-12-08T17:37:03.868083+00:00",
    "impacted_products": "",
    "what_changing": "",
    "why": "As a number of non-EU countries have been successfully using ELAN on a voluntary basis, giving legal value to the documents generated will improve the efficiency of completing customs procedures.\n\nThe EU is moving towards an electronic information exchange system linking all customs authorities and other relevant bodies within and outside the EU. The new ELAN system will be connected with the EU Single Window Environment for Customs. See ELAN: Electronic system for Agricultural Non-customs formalities .",
@@ -1531,13 +1531,13 @@
    "background": "For further information see AGRINFO’s October 2026 webinar: Introducing the EU’s new Electronic system for Agricultural Non-customs formalities (ELAN) (videos and presentation).",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg_impl/2020/761/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:23:06.885576+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:16.386499+00:00",
    "title_fr": "Utilisation volontaire par les pays tiers du système électronique pour les formalités agricoles non douanières (ELAN)",
    "summary_fr": "Les documents soumis à ELAN sur une base volontaire auront une valeur juridique pendant la période de transition",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:09.548023+00:00",
+   "translated_at": "2026-12-08T17:38:18.784111+00:00",
    "tags": [
     "Tariffs & quotas",
     "Trade"
@@ -1675,7 +1675,7 @@
    "regulation": "2026/2289",
    "summary": "EU increases MRLs for maleic hydrazide on animal products from 5 November 2026",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.479878+00:00",
+   "fetched_at": "2026-12-08T17:37:03.869167+00:00",
    "impacted_products": "Products of animal origin (swine, cattle, sheep, goat, horse, and poultry), milk, birds’ eggs",
    "what_changing": "The EU has increased the MRLs for maleic hydrazide on most animal products (see Table 1).",
    "why": "Following an application for a change of MRLs by the producer of maleic hydrazide, the European Food Safety Authority concluded that increasing the MRL would not pose a risk for consumers ( EFSA 2025 ).",
@@ -1684,13 +1684,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602289",
-   "detail_fetched_at": "2026-12-07T18:23:17.519255+00:00",
-   "title_fr": "Limites maximales de résidus pour l'hydrazide maléique",
+   "detail_fetched_at": "2026-12-08T17:38:23.190296+00:00",
+   "title_fr": "Limites maximales de résidus pour l’hydrazide maléique",
    "summary_fr": "L’UE augmente les LMR pour l’hydrazide maléique sur les produits animaux à compter du 5 novembre 2026",
-   "impacted_products_fr": "Produits d'origine animale (porcins, bovins, ovins, caprins, équidés et volailles), lait, œufs d'oiseaux",
+   "impacted_products_fr": "Produits d’origine animale (porcins, bovins, ovins, caprins, équidés et volailles), lait, œufs d’oiseaux",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:21.489650+00:00",
+   "translated_at": "2026-12-08T17:38:26.588726+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -1824,7 +1824,7 @@
    "regulation": "2026/2376",
    "summary": "EU updates rules on recycled plastic production and traceability of food packaging from 18 November 2026",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.479411+00:00",
+   "fetched_at": "2026-12-08T17:37:03.868612+00:00",
    "impacted_products": "Materials intended to come into contact with food",
    "what_changing": "The EU rules on food contact materials containing plastic originating from waste (Regulation 2022/1616 ) cover recycling technologies and processes, manufacturing, marketing, and use of plastic. These rules also apply to non-EU exporters of prepacked food products using recycled plastics that are sold in the EU. For more information, see Plastic food contact materials: basic rules .\n\nRegulation 2026/2376 introduces some changes to these rules, as follows. (Article numbers given below relate to Regulation 2022/1616 , which is amended by the new Regulation.)",
    "why": "The proposals aim to improve clarity, ensure better documentation and traceability of recycled plastic content, and simplify controls for businesses and authorities, in response to some needs that were identified during the first years of application of Regulation 2022/1616 .",
@@ -1833,13 +1833,13 @@
    "background": "Regulation 2022/1616 sets rules for the entire plastic recycling process to be used in food contact materials. Materials and articles intended to come into contact with foods (including packaging) that are made from recycled plastic, and used for products sold in the EU, must comply with these rules. The rules cover the decontamination of recycled plastic, the development and operation of plastic recycling processes, and how these recycled food contact materials are used. They also apply to installations, facilities, and companies based outside the EU. For more information see Plastic food contact materials: basic rules .\n\nCurrently, non-EU countries must appoint a national contact point that will contribute to ensuring compliance with the EU rules. These are listed at: Contact points for the competent authorities outside the EU . The European Commission does not provide guidance regarding the designation of competent authorities; each country must establish its own rules and procedures for auditing and controlling recycled plastic recovering installations and facilities. Questions can be emailed to SANTE-FCM-RECYCLING-REGISTER@ec.europa.eu .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2026/2376/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:23:10.084440+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:19.258795+00:00",
    "title_fr": "Règles de l'UE relatives aux plastiques recyclés utilisés dans les emballages alimentaires : mises à jour et clarifications",
    "summary_fr": "L’UE met à jour les règles relatives à la production de plastique recyclé et à la traçabilité des emballages alimentaires à compter du 18 novembre 2026",
    "impacted_products_fr": "\"Denrées alimentaires/Emballages\"",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:13.800089+00:00",
+   "translated_at": "2026-12-08T17:38:22.651356+00:00",
    "tags": [
     "Food contact materials",
     "Packaging",
@@ -1945,7 +1945,7 @@
    "regulation": "2026/2597",
    "summary": "EU authorises four processing aids for yeast fermentation in reduced-sugar fruit juices – applies from 26 November …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.715669+00:00",
+   "fetched_at": "2026-12-08T17:37:03.093691+00:00",
    "impacted_products": "Reduced-sugar fruit juices",
    "what_changing": "The European Union (EU) has authorised the processing aids listed in Table 1 for the production of reduced-sugar fruit juices and similar products using yeast fermentation. The Table gives the maximum quantities that may be used.\n\nThis Regulation updates Directive 2001/112/EC (Annex I, Part II, point 3).\n\nReduced-sugar fruit juice may be produced using authorised sugar-reduction processes, including:\n\nmembrane filtration yeast fermentation.\n\nWhen yeast fermentation is used, processing aids may improve the fermentation process and the quality of the final reduced-sugar juice, reducing their naturally occurring sugar content by at least 30% while maintaining the essential characteristics of the original fruit juice. These aids are used for:\n\nyeast rehydration, to activate dry yeast before fermentation yeast nutrition, to help yeast ferment sugars effectively.",
    "why": "The EU’s authorisation of these substances reflects significant technical progress in processing aids for yeast fermentation processes resulting in better-quality final products.",
@@ -1954,13 +1954,13 @@
    "background": "Directive 2001/112/EC lays down EU rules for fruit juices and similar products intended for human consumption, including definitions, authorised ingredients, treatments, and substances. It was amended by Directive 2024/1438 , which updated several “breakfast directives” covering honey, fruit juices, jams, and dehydrated milk products. For fruit juices, this amendment introduced new categories of reduced-sugar fruit juices and established the processes authorised for reducing naturally occurring sugars, namely membrane filtration and yeast fermentation.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg_del/2026/2597/oj",
-   "detail_fetched_at": "2026-12-07T18:22:36.480757+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:45.292144+00:00",
    "title_fr": "Auxiliaires technologiques pour la fermentation par levure dans les jus de fruits à teneur réduite en sucre",
-   "summary_fr": "L'UE autorise quatre auxiliaires technologiques pour la fermentation par levure dans les jus de fruits à teneur réduite en sucre – application à partir du 26 novembre…",
+   "summary_fr": "L'UE autorise quatre auxiliaires technologiques pour la fermentation par levure dans les jus de fruits à teneur réduite en sucre – application à partir du 26 novembre…",
    "impacted_products_fr": "Jus de fruits à teneur réduite en sucre",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:40.265192+00:00",
+   "translated_at": "2026-12-08T17:37:48.524665+00:00",
    "tags": [
     "Food safety"
    ]
@@ -2153,7 +2153,7 @@
    "regulation": "",
    "summary": "EU publishes its Vision 2040 for fisheries and aquaculture",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.716952+00:00",
+   "fetched_at": "2026-12-08T17:37:03.096482+00:00",
    "impacted_products": "Fisheries and aquaculture",
    "what_changing": "The Vision provides an overarching strategic direction for all EU action in the area of fisheries and aquaculture. It aims to:\n\naccelerate the transition to a more sustainable fisheries sector through healthy fish stocks, protecting the environment and workers, and fair competition ensure European Union (EU) food security by diversifying supply and consumption and by increasing EU aquaculture production establish digital traceability of all products throughout the supply chain by 2029 meet consumer demand for transparent information. Mandatory consumer information will be extended to prepared and preserved fishery and aquaculture products introduce a new simplified regulatory and administrative framework for EU aquaculture production by the end of 2027.\n\nThe EU will look to achieve this through:\n\ndiversification and sustainable imports . By 2029, digital traceability will be required for all products – including processed products – along the supply chain. Mandatory consumer information will be extended to prepared and preserved fishery and aquaculture products increasing EU aquaculture production while meeting EU consumers' expectations, including requirements on animal welfare. The EU will pay attention to fair competition for its producers in comparison with imports. By the end of 2027, the Commission will propose a simplified regulatory and administrative framework for aquaculture diversifying fish consumption. Currently, just five species (tuna, salmon, cod, Alaska pollock and shrimp) account for 42% of EU consumption.\n\nThe Vision includes (in Annex I ) the EU strategy on fishing outside the EU (see EU strategy on fisheries external action ). This aims to:\n\nbuild more sustainable supply chains through effective trade rules and sustainable global fisheries management enforce a zero-tolerance approach to illegal fishing with the full implementation of the digital catch certificate (CATCH) – it will continue to engage in structured dialogues with non-EU countries and provide capacity building, but the EU will close its market to countries that do not make significant improvements tackle global overcapacity and unfair competition strengthen social responsibility in fisheries management frameworks, including promoting the ratification and effective implementation of the ILO's international labour standards engage at regional level to ensure stable access to fishing grounds for the EU fleet in international waters – in the Northeast Atlantic, the Mediterranean and the Black Sea, as well as in West Africa, the Indian Ocean, and the Pacific regions – through a new generation of SFPAs.",
    "why": "Agriculture and fisheries face similar systemic challenges in ensuring sustainability and long-term competitiveness, food security, and preserving resources. Over 60% of aquatic food consumed in the EU today is imported. The EU aims to strengthen the sustainability of imports while improving the competitiveness and resilience of its fisheries and aquaculture sectors, including processing.",
@@ -2162,13 +2162,13 @@
    "background": "The EU regularly re-evaluates its objectives and adapts its rules to the changing global context. Analysis of current EU rules for aquaculture and fisheries found them to be inadequate to meet the challenges of:\n\ninadequate fish stocks – stocks have improved for certain species but are insufficient to meet increased global demand global competition – the socio-economic performance of the EU fishery and aquaculture sectors has not improved under the current Common Fisheries Policy; EU aquaculture production is stagnating, and returns on investment in the fisheries sector remain low climate change – the energy transition, increasing spatial competition, and geopolitical developments reinforce the need for the fisheries and aquaculture sectors to adapt and transform.\n\nThe Vision 2040 complements the EU’s Vision for Agriculture and Food and builds on the Fishers of the Future foresight study , the European Ocean Pact , and the evaluation of the Common Fisheries Policy Regulation . It also fits within the European Commission’s current agenda for simplification , the proposed EU budget for 2028–2034 , the Competitiveness Compass , the Union of Skills , the 2030 Consumer Agenda , the Bioeconomy Strategy , and the Nature Restoration Regulation .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/resource.html?uri=cellar:accbd77b-cd4a-11f1-8b4c-01aa75ed71a1.0001.02/DOC_1&format=PDF",
-   "detail_fetched_at": "2026-12-07T18:22:57.106907+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:05.898858+00:00",
    "title_fr": "Vision 2040 de l’UE pour la pêche et l’aquaculture",
    "summary_fr": "L’UE publie sa Vision 2040 pour la pêche et l’aquaculture",
    "impacted_products_fr": "Pêche et aquaculture",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:00.206006+00:00",
+   "translated_at": "2026-12-08T17:38:09.599706+00:00",
    "tags": [
     "Common Fisheries Policy"
    ]
@@ -2302,7 +2302,7 @@
    "regulation": "2026/1830",
    "summary": "European Commission sets out procedure for requesting temporary derogations (authorised exemptions) from plant health import bans or …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.716741+00:00",
+   "fetched_at": "2026-12-08T17:37:03.096017+00:00",
    "impacted_products": "Plants and plant products",
    "what_changing": "To maintain plant health, the EU can prohibit plants or plant products from entering the EU market, or impose special requirements on those products. Non-EU countries can request a temporary derogation (authorised exemption) from import prohibitions or special requirements (Regulation 2016/2031 , Arts. 40(1), 40(2), 42a(2)).\n\nThe new Regulation sets out a standardised procedure for requesting and assessing temporary derogations.",
    "why": "By formalising how requests are submitted and assessed, the EU aims to guarantee that all derogations are based on consistent scientific evidence and comparable risk assessments.",
@@ -2311,13 +2311,13 @@
    "background": "Under the EU Plant Health Law (Regulation 2016/2031 ), certain plants and plant products are prohibited from entering the EU because they present an unacceptable phytosanitary risk (Art. 40). Other plants and products may be imported, but only if they comply with specific pest-related requirements defined by the EU (Art. 41).\n\nThe Plant Health Law recognises that, in exceptional and justified situations, these prohibitions or requirements may be temporarily lifted. Article 42a allows the EU to grant temporary derogations, provided that the phytosanitary risk is properly assessed and can be effectively managed through appropriate measures.\n\nA review of the first 5 years of the EU Plant Health Law identified the need to clarify, simplify, and harmonise several plant health-related import procedures ( Council of the EU 2024 ). Differences in implementation between EU Member States, administrative burdens, and the absence of clear procedures for issues such as high-risk listings, temporary derogations, and equivalence created uncertainty for both EU authorities and non-EU trading partners. (See Revision of EU Plant Health Law .)",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601830",
-   "detail_fetched_at": "2026-12-07T18:22:53.226879+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:02.168454+00:00",
    "title_fr": "Procédure de l'UE relative aux dérogations temporaires concernant l'importation de végétaux et de produits végétaux",
    "summary_fr": "La Commission européenne établit une procédure pour demander des dérogations temporaires (exemptions autorisées) aux interdictions d'importation phytosanitaires ou…",
    "impacted_products_fr": "Végétaux et produits végétaux",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:56.584286+00:00",
+   "translated_at": "2026-12-08T17:38:05.470239+00:00",
    "tags": [
     "Exempted plants",
     "Plant health",
@@ -2575,7 +2575,7 @@
    "regulation": "",
    "summary": "EU to reduce MRLs for fenarimol from July 2027, with particular impacts on some fruits and vegetables, …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.481110+00:00",
+   "fetched_at": "2026-12-08T17:37:03.872271+00:00",
    "impacted_products": "",
    "what_changing": "The EU will reduce the MRLs for fenarimol as summarised in Table 1.",
    "why": "The MRLs for fenarimol that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation (see EFSA invites submission of data to support review of certain MRLs ), the European Food Safety Authority was not able to conclude a risk assessment due to inadequate toxicological data ( EFSA 2023 ).",
@@ -2584,13 +2584,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU - Questions and Answers .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:23:43.614141+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:47.749757+00:00",
    "title_fr": "Limites maximales de résidus pour le fénarimol",
-   "summary_fr": "L’UE va réduire les LMR du fénarimol à partir de juillet 2027, ce qui aura des répercussions particulières sur certains fruits et légumes…",
+   "summary_fr": "L’UE va réduire les LMR pour le fénarimol à partir de juillet 2027, avec des répercussions particulières sur certains fruits et légumes…",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:46.028263+00:00",
+   "translated_at": "2026-12-08T17:38:49.803994+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -2605,7 +2605,7 @@
    "regulation": "",
    "summary": "EU to reduce MRLs for dicofol with particular impacts on melons, cotton seeds, teas, hops, and poultry …",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.715884+00:00",
+   "fetched_at": "2026-12-08T17:37:03.094621+00:00",
    "impacted_products": "",
    "what_changing": "The EU will reduce the MRLs for dicofol as summarised in Table 1.",
    "why": "Dicofol has never been approved for use within the EU, and the MRLs for imported produce that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation (see EFSA invites submission of data to support review of certain MRLs ), the European Food Safety Authority has concluded that there is not sufficient toxicological data for melons, cotton seeds, teas, hops, and poultry products to allow a complete exposure assessment ( EFSA 2023 ).",
@@ -2614,13 +2614,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, refer to the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU - Questions and Answers .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:40.803527+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:52.507449+00:00",
    "title_fr": "Limites maximales de résidus pour le dicofol",
    "summary_fr": "L’UE va réduire les LMR pour le dicofol, ce qui aura des répercussions particulières sur les melons, les graines de coton, les thés, le houblon et la volaille…",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:43.164291+00:00",
+   "translated_at": "2026-12-08T17:37:55.481080+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -2635,7 +2635,7 @@
    "regulation": "",
    "summary": "EU to reduce MRLs for azocyclotin and cyhexatin on apples, oranges, and grapes to 0.01 mg/kg",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.716310+00:00",
+   "fetched_at": "2026-12-08T17:37:03.095087+00:00",
    "impacted_products": "",
    "what_changing": "The EU proposes to reduce the MRLs for the combined residues of azocyclotin and cyhexatin (reported as cyhexatin equivalents) on apples, oranges, and wine grapes.\n\nThe EU also proposes to reduce the current LODs on bulb vegetables, and to increase the LOD in honey and other apiculture products from 0.01 to 0.05 mg/kg.\n\nThe proposed changes are summarised in Table 1.",
    "why": "Azocyclotin and cyhexatin have never been approved for use within the EU, and the MRLs for imported produce that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation, the European Food Safety Authority was unable to establish or confirm appropriate toxicological reference values (TRVs) for azocyclotin and cyhexatin based on the data available (see EFSA invites submission of data to support review of certain MRLs ). Consequently, EFSA could only perform an indicative dietary risk assessment, and not a full consumer risk assessment based on validated TRVs ( EFSA 2023 ).",
@@ -2644,13 +2644,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU - Questions and Answers .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:47.394836+00:00",
-   "title_fr": "Limites maximales de résidus pour l’azocyclotin et le cyhexatin",
-   "summary_fr": "L'UE va réduire les LMR pour l'azocyclotin et le cyhexatine sur les pommes, les oranges et les raisins à 0,01 mg/kg",
+   "detail_fetched_at": "2026-12-08T17:37:55.949947+00:00",
+   "title_fr": "Limites maximales de résidus pour l’azocyclotin et la cyhexatine",
+   "summary_fr": "L'UE va réduire les LMR pour l'azocyclotin et le cyhexatin sur les pommes, les oranges et les raisins à 0,01 mg/kg",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:49.785563+00:00",
+   "translated_at": "2026-12-08T17:37:58.568846+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -2665,7 +2665,7 @@
    "regulation": "",
    "summary": "EU proposes to reduce the MRLs for diazinon on various products",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:47.716518+00:00",
+   "fetched_at": "2026-12-08T17:37:03.095532+00:00",
    "impacted_products": "",
    "what_changing": "The EU will reduce the MRLs for diazinon as summarised in Table 1.",
    "why": "The MRLs for diazinon that have been in place since the adoption of Regulation 396/2005 have never been reviewed. Following a series of evaluations and a stakeholder consultation (see EFSA invites submission of data to support review of certain MRLs ), the European Food Safety Authority has concluded that the existing MRLs are not substantiated ( EFSA 2023 ). The Regulation was amended during the decision-making process to take into account the presence of this substance in veterinary medicinal products. As a result, the MRLs for liver and kidney of swine, sheep, and goats are lowered to align with Regulation 37/2010 .",
@@ -2674,13 +2674,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .\n\nFor further information on the EU’s process and principles for setting MRLs, see Regulation of pesticide residues in the EU – Questions and Answers .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:50.309773+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:59.278242+00:00",
    "title_fr": "Limites maximales de résidus pour le diazinon",
-   "summary_fr": "L'UE propose de réduire les LMR du diazinon sur divers produits",
+   "summary_fr": "L’UE propose de réduire les LMR du diazinon sur divers produits",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:52.706608+00:00",
+   "translated_at": "2026-12-08T17:38:01.609875+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -2724,7 +2724,7 @@
    "regulation": "",
    "summary": "EU to raise MRLs for hexythiazox in hops and birds’ eggs from January 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.840975+00:00",
+   "fetched_at": "2026-12-08T17:37:03.093178+00:00",
    "impacted_products": "Hops, birds’ eggs",
    "what_changing": "The MRL for hexythiazox in hops will be raised from 3 mg/kg to 20 mg/kg.\n\nThe MRL for hexythiazox in birds’ eggs will be raised from the limit of determination (LOD) of 0.01 mg/kg to 0.05 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
    "why": "The MRLs for hops and birds’ eggs have been amended to align with Codex Alimentarius Commission maximum residue limits (CXLs) for hexythiazox on these products. The European Food Safety Authority did not identify risks to consumers at these levels ( EFSA 2025 ).",
@@ -2733,13 +2733,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:22:25.600113+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:41.520919+00:00",
    "title_fr": "Limite maximale de résidus pour l'hexythiazox",
    "summary_fr": "L’UE va relever les LMR pour l’hexythiazox dans le houblon et les œufs d’oiseaux à partir de janvier 2027",
    "impacted_products_fr": "Houblon, œufs d’oiseaux",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:28.942525+00:00",
+   "translated_at": "2026-12-08T17:37:44.901980+00:00",
    "tags": [
     "Pesticide MRLs"
    ]
@@ -2972,7 +2972,7 @@
    "regulation": "2024/1439; 2025/1164",
    "summary": "EU to increase mepiquat MRL in honey from early 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-04T14:17:17.994448+00:00",
+   "fetched_at": "2026-12-08T17:37:03.097448+00:00",
    "impacted_products": "Honey and other apiculture products",
    "what_changing": "The EU will increase the maximum residue level (MRL) for mepiquat in honey from 0.05 (the limit of determination, LOD) to 1.5 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
    "why": "Following an application for a change of MRL by the producer of mepiquat, the European Food Safety Authority evaluated the requested change and concluded that increasing the MRL would not pose a risk for consumers ( EFSA 2026 ).",
@@ -2981,13 +2981,13 @@
    "background": "In June 2025 the EU raised the MRL for mepiquat on grapes from 0.02 mg/kg (LOD) to 5 mg/kg (Regulation 2025/1164 ), in line with the Codex Alimentarius MRL (CXL), as it was not considered to be a concern for human safety.\n\nMRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R1164&qid=1759228094951",
-   "detail_fetched_at": "2026-12-04T14:17:40.405485+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:12.913002+00:00",
    "title_fr": "Limite maximale de résidus pour le mépiquat",
-   "summary_fr": "L'UE va augmenter la LMR de mépiquat dans le miel à partir du début de 2027",
+   "summary_fr": "L'UE va augmenter la LMR de mépiquat dans le miel à partir du début de 2027",
    "impacted_products_fr": "MIEL ET AUTRES PRODUITS DE L' APICULTURE",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-03T06:10:18.987227+00:00",
+   "translated_at": "2026-12-08T17:38:16.013750+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -3233,7 +3233,7 @@
    "regulation": "",
    "summary": "EU to increase MRLs for folpet on bananas and in honey from early 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.480316+00:00",
+   "fetched_at": "2026-12-08T17:37:03.870125+00:00",
    "impacted_products": "Bananas, honey",
    "what_changing": "The EU will increase the MRL for folpet on bananas from 0.03 (the limit of determination, LOD) to 0.9 mg/kg, and in honey from 0.05 (LOD) to 0.7 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
    "why": "Following an application for a change of MRLs by the producer of folpet, the European Food Safety Authority evaluated the requested changes and concluded that increasing the MRL would not pose a risk for consumers ( EFSA 2026 ).",
@@ -3242,13 +3242,13 @@
    "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-   "detail_fetched_at": "2026-12-07T18:23:26.020678+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:29.800099+00:00",
    "title_fr": "Limites maximales de résidus pour le folpet",
    "summary_fr": "L’UE va augmenter les LMR pour le folpet sur les bananes et dans le miel à partir du début de 2027",
    "impacted_products_fr": "Bananes, miel",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:29.813686+00:00",
+   "translated_at": "2026-12-08T17:38:32.834386+00:00",
    "tags": [
     "Food safety",
     "Pesticide MRLs"
@@ -3263,7 +3263,7 @@
    "regulation": "2023/1442, 2025/2240, 2026/24…",
    "summary": "EU authorises the use of multiple substances in plastic food contact materials from 18 November 2026",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:48.479642+00:00",
+   "fetched_at": "2026-12-08T17:37:03.869648+00:00",
    "impacted_products": "",
    "what_changing": "",
    "why": "The authorisation of substances for the manufacture of plastic FCM under Regulation 2026/2412 follows safety evaluations by the European Food Safety Authority (EFSA 2022a , 2022b , 2023 , 2024 ).",
@@ -3272,13 +3272,13 @@
    "background": "Regulation 10/2011 specifies which substances may be used in plastic FCM, and establishes specific migration limits (SML) that limit their presence in food. For substances with no SML or other restrictions in Annex I, a generic SML of 60 mg/kg applies.\n\nThe Regulation also requires that materials and articles comply with specified quality and safety standards, and that they are labelled appropriately. The Regulation applies to all plastic materials and articles intended to come into contact with food, including packaging, containers, and utensils.",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2026/2412/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:23:14.378005+00:00",
+   "detail_fetched_at": "2026-12-08T17:38:27.215206+00:00",
    "title_fr": "Matériaux en contact avec les denrées alimentaires : substances autorisées",
    "summary_fr": "L’UE autorise l’utilisation de plusieurs substances dans les matériaux plastiques en contact avec des denrées alimentaires à compter du 18 novembre 2026",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:23:16.931255+00:00",
+   "translated_at": "2026-12-08T17:38:29.405342+00:00",
    "tags": [
     "Food contact materials"
    ]
@@ -3410,7 +3410,7 @@
    "regulation": "2024/1078, 2024/2633, 2025/13…",
    "summary": "EU to raise MRLs for azoxystrobin in avocados, kumquats, and pineapples from January 2027",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:46.841214+00:00",
+   "fetched_at": "2026-12-08T17:37:02.378212+00:00",
    "impacted_products": "",
    "what_changing": "The EU will raise the MRLs for azoxystrobin from January 2027 as summarised in Table 1.",
    "why": "Kumquats are classified within the citrus fruits ( CAC 2014 ). The EU is now setting the azoxystrobin MRL for kumquats at 15 mg/kg to align with the MRLs for citrus fruits.\n\nFor avocados and pineapples, the MRLs are being aligned with the Codex Maximum Residue Limits (CXLs), which the European Food Safety Authority has concluded are acceptable for consumer safety ( CAC 2025 , EFSA 2025 ).",
@@ -3419,13 +3419,13 @@
    "background": "",
    "detail_summary": "",
    "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2025/1305/oj/eng",
-   "detail_fetched_at": "2026-12-07T18:22:29.462693+00:00",
+   "detail_fetched_at": "2026-12-08T17:37:38.988256+00:00",
    "title_fr": "Limites maximales de résidus pour l'azoxystrobine",
-   "summary_fr": "L’UE va relever les LMR pour l’azoxystrobine dans les avocats, les kumquats et les ananas à partir de janvier 2027",
+   "summary_fr": "L'UE va relever les LMR pour l'azoxystrobine dans les avocats, les kumquats et les ananas à partir de janvier 2027",
    "impacted_products_fr": "",
    "timeline_fr": "",
    "actions_fr": "",
-   "translated_at": "2026-12-07T18:22:31.826556+00:00",
+   "translated_at": "2026-12-08T17:37:41.182098+00:00",
    "tags": [
     "Pesticide MRLs"
    ]
@@ -3587,7 +3587,7 @@
    "description": "September 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187655+00:00"
+   "fetched_at": "2026-12-08T17:37:04.666295+00:00"
   },
   {
    "id": "eu_trade_policy_april-july-2025_pdf",
@@ -3597,7 +3597,7 @@
    "description": "September 2025",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189062+00:00"
+   "fetched_at": "2026-12-08T17:37:04.669504+00:00"
   },
   {
    "id": "deforestation_products_africa_2024-c_uxpx9og_pdf",
@@ -3607,7 +3607,7 @@
    "description": "September 2024",
    "category": "Regional vulnerability assessments",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190538+00:00"
+   "fetched_at": "2026-12-08T17:37:04.672869+00:00"
   },
   {
    "id": "eu_trade_policy_jul-sep_pdf",
@@ -3617,7 +3617,7 @@
    "description": "October 2026",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187525+00:00"
+   "fetched_at": "2026-12-08T17:37:04.665973+00:00"
   },
   {
    "id": "exporting_honey_to_eu_v2_pdf",
@@ -3627,7 +3627,7 @@
    "description": "October 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187398+00:00"
+   "fetched_at": "2026-12-08T17:37:04.665676+00:00"
   },
   {
    "id": "exporting_honey_to_eu_2024_pdf",
@@ -3637,7 +3637,7 @@
    "description": "October 2024",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190415+00:00"
+   "fetched_at": "2026-12-08T17:37:04.672584+00:00"
   },
   {
    "id": "eu_rules_on_recycled_plastic-implications_africa_pdf",
@@ -3647,7 +3647,7 @@
    "description": "November 2026",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187238+00:00"
+   "fetched_at": "2026-12-08T17:37:04.665353+00:00"
   },
   {
    "id": "bpa-substances_of_concern_in_food_packaging_pdf",
@@ -3657,7 +3657,7 @@
    "description": "May 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188288+00:00"
+   "fetched_at": "2026-12-08T17:37:04.667739+00:00"
   },
   {
    "id": "new_eu_rules_ppwr_and_bpa_ghana_pdf",
@@ -3667,7 +3667,7 @@
    "description": "May 2026",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188412+00:00"
+   "fetched_at": "2026-12-08T17:37:04.668021+00:00"
   },
   {
    "id": "use_of_antimicrobials_in_farmed_animals_in_the_food_supply_chain_en_pdf",
@@ -3677,7 +3677,7 @@
    "description": "May 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188563+00:00"
+   "fetched_at": "2026-12-08T17:37:04.668320+00:00"
   },
   {
    "id": "guidance_temporary-increase-official-controls_2025_1_pdf",
@@ -3687,7 +3687,7 @@
    "description": "May 2025",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189565+00:00"
+   "fetched_at": "2026-12-08T17:37:04.670637+00:00"
   },
   {
    "id": "pfas-substances-of-concern-in-food-packaging_pdf",
@@ -3697,7 +3697,7 @@
    "description": "June 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188165+00:00"
+   "fetched_at": "2026-12-08T17:37:04.667455+00:00"
   },
   {
    "id": "exporting-aquaculture-products-to-the-eu_pdf",
@@ -3707,7 +3707,7 @@
    "description": "June 2025",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189322+00:00"
+   "fetched_at": "2026-12-08T17:37:04.670077+00:00"
   },
   {
    "id": "agrinfo_-_mineral_oil_hydrocarbons_in_food_2024-cc-2_pdf",
@@ -3717,7 +3717,7 @@
    "description": "June 2025",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189444+00:00"
+   "fetched_at": "2026-12-08T17:37:04.670362+00:00"
   },
   {
    "id": "eu_trade_policy_apr-jun-2026_pdf",
@@ -3727,7 +3727,7 @@
    "description": "July 2026",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187783+00:00"
+   "fetched_at": "2026-12-08T17:37:04.666583+00:00"
   },
   {
    "id": "exporting_fishery_products_to_the_european_union_pdf",
@@ -3737,7 +3737,7 @@
    "description": "July 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.187908+00:00"
+   "fetched_at": "2026-12-08T17:37:04.666870+00:00"
   },
   {
    "id": "traditional-foods-implications-authorisation-process_pdf",
@@ -3747,7 +3747,7 @@
    "description": "July 2026",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188035+00:00"
+   "fetched_at": "2026-12-08T17:37:04.667174+00:00"
   },
   {
    "id": "the-eu-deforestation-regulation_pdf",
@@ -3757,7 +3757,7 @@
    "description": "July 2025",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189201+00:00"
+   "fetched_at": "2026-12-08T17:37:04.669782+00:00"
   },
   {
    "id": "guidance_for_organic_operators_and_groups_pdf",
@@ -3767,7 +3767,7 @@
    "description": "January 2026",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188818+00:00"
+   "fetched_at": "2026-12-08T17:37:04.668894+00:00"
   },
   {
    "id": "eu_trade_policy_sep-dec-2025_pdf",
@@ -3777,7 +3777,7 @@
    "description": "January 2026",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188940+00:00"
+   "fetched_at": "2026-12-08T17:37:04.669196+00:00"
   },
   {
    "id": "implications-of-organic-regulation-in-dominican-republic_2024_pdf",
@@ -3787,7 +3787,7 @@
    "description": "January 2025",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190173+00:00"
+   "fetched_at": "2026-12-08T17:37:04.672010+00:00"
   },
   {
    "id": "eu_trade_policy_sep-dec_2024_pdf",
@@ -3797,7 +3797,7 @@
    "description": "January 2025",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190292+00:00"
+   "fetched_at": "2026-12-08T17:37:04.672298+00:00"
   },
   {
    "id": "exporting_fresh_capsicum_to_eu_2025_pdf",
@@ -3807,7 +3807,7 @@
    "description": "February 2025",
    "category": "Guides on new regulations",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190043+00:00"
+   "fetched_at": "2026-12-08T17:37:04.671738+00:00"
   },
   {
    "id": "eu_trade_policy_jan-mar-2026_pdf",
@@ -3817,7 +3817,7 @@
    "description": "April 2026",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.188699+00:00"
+   "fetched_at": "2026-12-08T17:37:04.668601+00:00"
   },
   {
    "id": "temporary_increases_in_eu_official_controls-q-point-2025_pdf",
@@ -3827,7 +3827,7 @@
    "description": "April 2025",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189682+00:00"
+   "fetched_at": "2026-12-08T17:37:04.670908+00:00"
   },
   {
    "id": "impacts-reg-2019-1793-quantitative-ptalks-2025_pdf",
@@ -3837,7 +3837,7 @@
    "description": "April 2025",
    "category": "Regulatory impacts",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189803+00:00"
+   "fetched_at": "2026-12-08T17:37:04.671195+00:00"
   },
   {
    "id": "eu_trade_policy_jan-mar_2025_pdf",
@@ -3847,7 +3847,7 @@
    "description": "April 2025",
    "category": "Trade digests",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.189922+00:00"
+   "fetched_at": "2026-12-08T17:37:04.671467+00:00"
   },
   {
    "id": "impacts_regulatory_change_africa_2024_pdf",
@@ -3857,7 +3857,7 @@
    "description": "April 2024",
    "category": "Regional vulnerability assessments",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190660+00:00"
+   "fetched_at": "2026-12-08T17:37:04.673163+00:00"
   },
   {
    "id": "impacts_regulatory_change_latin_america_caribbean_2024_pdf",
@@ -3867,7 +3867,7 @@
    "description": "April 2024",
    "category": "Regional vulnerability assessments",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190782+00:00"
+   "fetched_at": "2026-12-08T17:37:04.673442+00:00"
   },
   {
    "id": "impacts_regulatory_change_europe_middle_east_2024_pdf",
@@ -3877,7 +3877,7 @@
    "description": "April 2024",
    "category": "Regional vulnerability assessments",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.190905+00:00"
+   "fetched_at": "2026-12-08T17:37:04.673729+00:00"
   },
   {
    "id": "impacts_regulatory_change_asia_2024_pdf",
@@ -3887,7 +3887,7 @@
    "description": "April 2024",
    "category": "Regional vulnerability assessments",
    "source": "agrinfo.eu",
-   "fetched_at": "2026-12-07T18:21:49.191025+00:00"
+   "fetched_at": "2026-12-08T17:37:04.674016+00:00"
   }
  ],
  "tags": [
@@ -4673,5 +4673,5 @@
    "impacted_products": "NGT plants and products"
   }
  ],
- "exported_at": "2026-12-07T18:23:46.093324+00:00"
+ "exported_at": "2026-12-08T17:38:49.889731+00:00"
 }
