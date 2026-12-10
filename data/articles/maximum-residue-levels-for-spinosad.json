@@ -9,7 +9,7 @@
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-07T18:21:47.715416+00:00",
+  "fetched_at": "2026-12-10T21:55:29.416876+00:00",
   "update": "The European Union (EU) will increase the maximum residue level (MRL) for spinosad in teas from 0.1 to 10 mg/kg, in line with Codex Alimentarius MRLs.",
   "impacted_products": "Teas",
   "what_changing": "The MRL for spinosad in teas will be raised from the limit of determination (LOD) 0.1 to 10 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
@@ -23,9 +23,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-07T18:22:32.359480+00:00",
+  "detail_fetched_at": "2026-12-10T21:56:14.452045+00:00",
   "title_fr": "Limites maximales de résidus pour le spinosad",
-  "summary_fr": "L’UE va relever les LMR pour le spinosad dans les thés à partir de janvier 2027",
+  "summary_fr": "L'UE va relever les LMR pour le spinosad dans les thés à partir de janvier 2027",
   "impacted_products_fr": "Thé",
-  "translated_at": "2026-12-07T18:22:35.956646+00:00"
+  "translated_at": "2026-12-10T21:56:17.981105+00:00"
 }

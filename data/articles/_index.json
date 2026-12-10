@@ -2,35 +2,35 @@
   "total": 61,
   "articles": [
     "mineral-oil-hydrocarbons-and-food",
-    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
     "official-veterinarians-treatment-of-meat-containing-medicine-residues",
-    "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "tariff-suspensions-on-certain-agricultural-products-2027",
-    "pesticide-residues-in-foods-for-infants-and-young-children",
+    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
+    "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "maximum-residue-levels-for-etofenprox",
     "tariff-quotas-on-certain-agricultural-products-2027",
     "maximum-residue-levels-for-fenpropidin",
-    "maximum-residue-level-for-hexythiazox",
-    "maximum-residue-level-for-hexythiazox",
+    "pesticide-residues-in-foods-for-infants-and-young-children",
+    "maximum-residue-levels-for-azoxystrobin",
+    "maximum-residue-levels-for-spinosad",
     "maximum-residue-levels-for-azoxystrobin",
     "processing-aids-for-yeast-fermentation-in-reduced-sugar-fruit-juices",
-    "maximum-residue-levels-for-diazinon",
     "maximum-residue-levels-for-dicofol",
+    "maximum-residue-levels-for-diazinon",
     "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
     "maximum-residue-levels-for-milbemectin",
     "eu-procedure-on-temporary-derogations-to-import-plants-and-plant-products",
-    "maximum-residue-level-for-mepiquat",
+    "voluntary-use-by-non-eu-countries-of-the-electronic-system-for-agricultural-non-customs-formalities-elan",
     "eu-vision-2040-for-fisheries-and-aquaculture",
     "maximum-residue-level-for-mepiquat",
     "eu-vision-2040-for-fisheries-and-aquaculture",
     "eu-rules-on-recycled-plastic-used-in-food-packaging-updates-and-clarifications",
     "maximum-residue-levels-for-maleic-hydrazide",
     "food-contact-materials-authorised-substances",
-    "list-of-union-quarantine-pests-and-plant-health-import-requirements",
     "bivalve-molluscs-hygiene-requirements",
-    "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
     "maximum-residue-levels-for-folpet",
-    "the-elan-data-model"
+    "the-elan-data-model",
+    "customs-codes-for-plant-products-that-must-meet-eu-phytosanitary-requirements",
+    "list-of-union-quarantine-pests-and-plant-health-import-requirements"
   ],
   "publications": [
     "eu_rules_on_recycled_plastic-implications_africa_pdf",
@@ -65,5 +65,5 @@
     "impacts_regulatory_change_europe_middle_east_2024_pdf",
     "impacts_regulatory_change_asia_2024_pdf"
   ],
-  "fetched_at": "2026-12-09T19:56:59.302120+00:00"
+  "fetched_at": "2026-12-10T21:57:27.121465+00:00"
 }
