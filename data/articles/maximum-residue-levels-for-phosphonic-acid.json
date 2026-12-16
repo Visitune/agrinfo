@@ -1,0 +1,33 @@
+{
+  "id": "maximum-residue-levels-for-phosphonic-acid",
+  "title": "Maximum residue levels for phosphonic acid",
+  "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-phosphonic-acid/",
+  "pub_date": "2025-04-25",
+  "revised_date": "Dec. 2, 2026",
+  "regulation": "2025/581, 2026/876",
+  "summary": "EU to raise MRLs for phosphonic acid in bananas, pineapples, radishes, kales, and beans and peas without …",
+  "tags": [
+    "Food safety",
+    "Pesticide MRLs"
+  ],
+  "fetched_at": "2026-12-16T01:52:01.285473+00:00",
+  "update": "The EU will increase the maximum residue levels (MRLs) for phosphonic acid in bananas, pineapples, radishes, kales, and beans and peas without pods from March 2027.",
+  "impacted_products": "",
+  "what_changing": "",
+  "why": "The European Food Safety Authority ( EFSA 2026 ) has confirmed that the new MRL levels are safe for consumers. This follows two requests by manufacturers for the MRLs for potassium phosphonates on these products to be modified. (Potassium phosphonates are included in the EU’s residue definition for phosphonic acid.)",
+  "timeline": "The new MRLs are expected to apply from March 2027 .",
+  "actions": "",
+  "background": "In 2024, the EU changed its residue definition for fosetyl-Al, potassium phosphonates, and disodium phosphonates to “phosphonic acid and its salts”.\n\nMRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
+  "resources": "EFSA (2026) Modification of the existing maximum residue levels for potassium phosphonates in various crops . EFSA Journal, 24(8): e10290. Commission Regulation (EU) 2026/876 as regards maximum residue levels for acetamiprid, aclonifen, deltamethrin, oxathiapiprolin and potassium phosphonates in or on certain products. Commission Regulation (EU) 2025/581 as regards maximum residue levels for cycloxydim, dichlorprop-P, flupyradifurone, methyl nonyl ketone, plant oils/citronella oil, potassium sorbate and potassium phosphonate in or on certain products.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/eli/reg/2025/581/oj",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202600876",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2025/581/oj",
+  "detail_fetched_at": "2026-12-16T01:52:25.572275+00:00",
+  "title_fr": "Limites maximales de résidus pour l’acide phosphonique",
+  "summary_fr": "L'UE va relever les LMR pour l'acide phosphonique dans les bananes, les ananas, les radis, les choux frisés, ainsi que les haricots et les pois sans…",
+  "translated_at": "2026-12-16T01:52:28.168253+00:00"
+}

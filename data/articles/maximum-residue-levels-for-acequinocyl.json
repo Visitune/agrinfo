@@ -3,22 +3,22 @@
   "title": "Maximum residue levels for acequinocyl",
   "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-acequinocyl/",
   "pub_date": "2026-02-04",
-  "revised_date": "Oct. 17, 2026",
+  "revised_date": "Dec. 2, 2026",
   "regulation": "2026/140, 2026/2289",
-  "summary": "Acequinocyl MRLs for blueberries, cranberries, currants, and gooseberries will increase from 5 November 2026",
+  "summary": "EU to increase MRLs for acequinocyl in berries, celeries, fennels, and rhubarbs from March 2027",
   "tags": [
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-11-18T15:01:56.392411+00:00",
-  "update": "The European Union (EU) has increased the maximum residue levels (MRLs) for acequinocyl on blueberries, cranberries, currants, and gooseberries. This follows an increase in the MRL for strawberries in February 2026.",
-  "impacted_products": "Blueberries, cranberries, currants, gooseberries, strawberries",
-  "what_changing": "The EU has increased the MRLs for acequinocyl on blueberries, cranberries, currants (black, red, and white), and gooseberries (green, red, and yellow) from the limit of determination (LOD) of 0.01 mg/kg to 2 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)\n\nIn February 2026, the EU increased the MRL for acequinocyl on strawberries from 0.01 to 0.3 mg/kg.",
-  "why": "An application for a change of MRLs by the producer of acequinocyl was evaluated by the European Food Safety Authority, and the requested changes were found to be safe for consumers ( EFSA 2025a ).",
-  "timeline": "The new MRLs on blueberries, cranberries, currants, and gooseberries apply from 5 November 2026 .\n\nThe new MRL on strawberries applies from 11 February 2026.",
+  "fetched_at": "2026-12-16T01:52:01.286101+00:00",
+  "update": "The European Union (EU) will increase the maximum residue levels (MRLs) for acequinocyl in various berries, fennels, and rhubarbs from March 2027.",
+  "impacted_products": "",
+  "what_changing": "",
+  "why": "The European Food Safety Authority has confirmed that the new MRLs are safe for consumers (EFSA 2026a , 2026b ). This follows requests by the manufacturers of this active substance for the MRLs to be modified.",
+  "timeline": "The new MRLs in Table 1 are expected to apply from March 2027 .",
   "actions": "",
   "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database . For further information on the setting of import tolerances, see Pesticide residue import tolerance MRLs explained .\n\nThe MRL on strawberries was increased in February 2026 following a review by EFSA (2025b ).",
-  "resources": "EFSA (2025a) Modification of the existing maximum residue level for acequinocyl in various crops . EFSA Journal, 23(12): e9810. EFSA (2025b) Modification of the existing maximum residue level for acequinocyl in strawberries . EFSA Journal, 23(1): e9207.",
+  "resources": "EFSA (2026a) Modification of the existing maximum residue levels for acequinocyl in cane fruits and other small fruits and berries . EFSA Journal, 24(5): e10101. EFSA (2026b) Modification of the existing maximum residue levels for acequinocyl in celeries, Florence fennel and rhubarb . EFSA Journal, 24(7): e10261. Commission Regulation (EU) 2026/2289 as regards maximum residue levels for acequinocyl, deltamethrin, dodine, maleic hydrazide, pinoxaden and prothioconazole in or on certain products Commission Regulation (EU) 2026/140 as regards maximum residue levels for acequinocyl, chlormequat, metalaxyl-M, pyraclostrobin, sulfoxaflor and trifloxystrobin in or on certain products",
   "detail_summary": "",
   "eurlex_urls": [
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602289",
@@ -26,9 +26,8 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602289",
-  "detail_fetched_at": "2026-11-18T15:04:05.534082+00:00",
+  "detail_fetched_at": "2026-12-16T01:52:33.238577+00:00",
   "title_fr": "Limites maximales de résidus pour l’acéquinocyl",
-  "summary_fr": "Les LMR d'acéquinocyl pour les myrtilles, les canneberges, les groseilles et les groseilles à maquereau augmenteront à partir du 5 novembre 2026",
-  "impacted_products_fr": "Myrtilles, canneberges, groseilles, groseilles à maquereau, fraises",
-  "translated_at": "2026-11-18T15:04:09.826013+00:00"
+  "summary_fr": "L'UE va augmenter les LMR pour l'acéquinocyl dans les baies, les céleris, les fenouils et les rhubarbes à partir de mars 2027",
+  "translated_at": "2026-12-16T01:52:35.680242+00:00"
 }
