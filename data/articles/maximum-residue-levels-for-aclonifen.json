@@ -9,7 +9,7 @@
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-16T01:52:01.286384+00:00",
+  "fetched_at": "2026-12-16T16:39:36.988279+00:00",
   "update": "The European Union (EU) will increase the maximum residue level (MRL) for aclonifen on lupins/lupini beans to 0.02 mg/kg. This follows an increase earlier in 2026 for the MRL on anise/aniseed to 0.03 mg/kg.",
   "impacted_products": "Lupins/lupini beans, anise/aniseed",
   "what_changing": "",
@@ -24,9 +24,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202600876",
-  "detail_fetched_at": "2026-12-16T01:52:36.178922+00:00",
-  "title_fr": "Limites maximales de résidus pour l’aclonifène",
+  "detail_fetched_at": "2026-12-16T16:40:18.956843+00:00",
+  "title_fr": "Limites maximales de résidus pour l'aclonifène",
   "summary_fr": "L'UE va relever la LMR pour l'aclonifène dans les lupins/fèves de lupin à partir de mars 2027",
   "impacted_products_fr": "Lupins/fèves de lupin, anis/graines d'anis",
-  "translated_at": "2026-12-16T01:52:39.881858+00:00"
+  "translated_at": "2026-12-16T16:40:22.250145+00:00"
 }

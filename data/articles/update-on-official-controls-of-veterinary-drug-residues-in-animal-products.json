@@ -1,0 +1,36 @@
+{
+  "id": "update-on-official-controls-of-veterinary-drug-residues-in-animal-products",
+  "title": "Update on official controls of veterinary drug residues in animal products",
+  "url": "https://agrinfo.eu/book-of-reports/update-on-official-controls-of-veterinary-drug-residues-in-animal-products/",
+  "pub_date": "2026-12-11",
+  "revised_date": "",
+  "regulation": "2026/2092, 2026/2634",
+  "summary": "EU clarifies residue control plans for pharmacologically active substances in animal products – applies from 1 January …",
+  "tags": [
+    "Food safety",
+    "Veterinary residues"
+  ],
+  "fetched_at": "2026-12-16T16:39:36.348182+00:00",
+  "update": "Competent authorities of both European Union (EU) and non-EU countries must set and implement residue control plans for animal products put on the EU market. Drawing on experience gained since 2022, the EU has adopted two Regulations that:\n\nremove the obligation to take samples of combinations of anti-inflammatory substances, sedatives, and any other pharmacologically active substances [A(3)(f)] for honey and insects add guidance for the selection of combinations of substance groups and commodity groups that competent authorities must apply when designing their annual residue control plan (for group B substances) clarify that where the Regulation refers to “groups of substances”, all substance groups mentioned must be checked – for example, under substance group A(2), samples of A(2)(a), A(2)(b), A(2)(c), and A(2)(d) must be taken; it is not enough to take only samples of A(2)(b).\n\nCompetent authorities should take these clarifications into account when developing their annual residue control plans.",
+  "impacted_products": "Animal products",
+  "what_changing": "The EU has clarified the requirements regarding residue control plans for pharmacologically active substances in animal products. This is based on the experience of carrying out official controls of veterinary drug residues in line with the rules established in 2022 (see Official controls of veterinary drug residues in products of animal origin ).\n\nThe EU has introduced the following clarifications.\n\nRemoval of the mandatory sampling requirement for substances in group A(3)(f) for insects and honey. These substances are prohibited anti-inflammatories, sedatives, and any other pharmacologically active substances (Regulation 2022/1644 , Annex II, A.1). For group B substances authorised for use in food-producing animals, guidance for selection of combinations of substance groups and commodity groups that competent authorities must apply when designing their annual residue control plan (see Table 1 for details). Clarification that where categories of substance groups containing different groups of substances must be tested, all substance groups in these categories should be checked (according to Regulation 2022/1644 , Annex II): for group A(2), the substances are (a) chloramphenicol; (b) nitrofurans; (c) dimetridazole, metronidazole, ronidazole, and other nitro-imidazoles; and (d) other substances for group A(3)(f), the substances are anti-inflammatories, sedatives, and any other pharmacologically active substances for group B(1)(d), the substances are non-steroidal anti-inflammatory drugs (NSAIDs), corticosteroids, and glucocorticosteroids.",
+  "why": "The substances in group A(3)(f) are not relevant for insects and honey.\n\nThe combinations for group B substances are clarified to ensure a more harmonised approach to controls across the EU.\n\nThe reference to broad categories of substances in Regulation 2022/1644 was previously unclear.",
+  "timeline": "These amendments to residue control plan requirements apply from 1 January 2027 .",
+  "actions": "",
+  "background": "In 2022, the EU reviewed its requirements regarding controls of pharmacologically active substances authorised as veterinary medicinal products, feed additives, and prohibited or unauthorised pharmacologically active substances and residues in animal products. The revised requirements introduced a risk-based approach to these controls, including for animal products imported from non-EU countries.\n\nRegulation 2022/1644 (see EU updates rules on official controls of veterinary drug residues in animal products ) contains details of group A and group B substances, while the frequencies of controls are explained in Regulation 2022/1646 (see Official controls on the use of pharmacologically active substances and their residues ).\n\nThe EU regularly reviews its requirements to take account of new scientific knowledge and practical experience.",
+  "resources": "Commission Delegated Regulation (EU) 2022/1644 supplementing Regulation (EU) 2017/625 with specific requirements for the performance of official controls on the use of pharmacologically active substances authorised as veterinary medicinal products or as feed additives and of prohibited or unauthorised pharmacologically active substances and residues thereof. Commission Implementing Regulation (EU) 2022/1646 on uniform practical arrangements for the performance of official controls as regards the use of pharmacologically active substances authorised as veterinary medicinal products or as feed additives and of prohibited or unauthorised pharmacologically active substances and residues thereof, on specific content of multi-annual national control plans and specific arrangements for their preparation. Online resources from the European Commission: Guidelines on EU requirements for entry of animals and products of animal origin: Control plans for residues of veterinary medicines, pesticides and contaminants Official controls on imported products Notice on a guidance document on the implementation of the requirements for the multi-annual national control plans as set out in Articles 109 to 111 of Regulation (EU) 2017/625.",
+  "detail_summary": "",
+  "eurlex_urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602092",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602634",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02022R1644-20250101",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022R1644&qid=1666618294805",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02022R1646-20250101"
+  ],
+  "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602092",
+  "detail_fetched_at": "2026-12-16T16:39:42.731483+00:00",
+  "title_fr": "Point sur les contrôles officiels des résidus de médicaments vétérinaires dans les produits d’origine animale",
+  "summary_fr": "L’UE clarifie les plans de contrôle des résidus de substances pharmacologiquement actives dans les produits d’origine animale : application à partir du 1er janvier…",
+  "impacted_products_fr": "Produits animaux",
+  "translated_at": "2026-12-16T16:39:46.336851+00:00"
+}
