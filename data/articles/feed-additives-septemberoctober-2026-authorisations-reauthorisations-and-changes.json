@@ -10,7 +10,7 @@
     "Feed additives",
     "Feed safety"
   ],
-  "fetched_at": "2026-12-16T16:39:36.990543+00:00",
+  "fetched_at": "2026-12-17T12:19:00.211664+00:00",
   "update": "Overview of the latest authorisations and reauthorisations of feed additives and their use in animal nutrition, including changes to some existing authorisations.",
   "impacted_products": "",
   "what_changing": "",
@@ -28,8 +28,5 @@
     "https://eur-lex.europa.eu/eli/reg_impl/2026/2072/oj/eng"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/91/corrigendum/2026-08-11/oj",
-  "detail_fetched_at": "2026-12-16T16:40:38.440772+00:00",
-  "title_fr": "Additifs pour l'alimentation animale : autorisations, renouvellements d'autorisations et modifications de septembre à octobre 2026",
-  "summary_fr": "L'UE autorise et renouvelle l'autorisation de certains additifs pour l'alimentation animale",
-  "translated_at": "2026-12-16T16:40:40.848928+00:00"
+  "detail_fetched_at": "2026-12-17T12:19:31.239764+00:00"
 }
