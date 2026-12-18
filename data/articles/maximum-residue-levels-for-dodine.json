@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-16T01:52:01.285798+00:00",
+  "fetched_at": "2026-12-18T11:56:34.150676+00:00",
   "update": "The European Union (EU) will increase the maximum residue level (MRL) for dodine in honey from 0.05 to 0.3 mg/kg from March 2027.",
   "impacted_products": "Wine grapes, table grapes, honey and other apiculture products",
   "what_changing": "",
@@ -25,9 +25,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602289",
-  "detail_fetched_at": "2026-12-16T01:52:28.839641+00:00",
+  "detail_fetched_at": "2026-12-18T11:57:07.362906+00:00",
   "title_fr": "Limites maximales de résidus pour la dodine",
   "summary_fr": "L'UE va relever la LMR pour la dodine dans le miel et d'autres produits apicoles à partir de mars 2027",
   "impacted_products_fr": "Raisins de cuve, raisins de table, miel et autres produits de l’apiculture",
-  "translated_at": "2026-12-16T01:52:32.511771+00:00"
+  "translated_at": "2026-12-18T11:57:10.754721+00:00"
 }
