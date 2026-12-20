@@ -10,7 +10,7 @@
     "Labelling",
     "Organic production"
   ],
-  "fetched_at": "2026-12-19T11:27:07.761036+00:00",
+  "fetched_at": "2026-12-20T11:35:40.744386+00:00",
   "update": "The European Union (EU) institutions have agreed amendments to the EU Organic Regulation 2018/848 . The new rules have not yet been published.\n\nThe amended Regulation includes important changes concerning the composition of groups of operators. The maximum size and organic turnover of members’ holdings is increased, and the requirement related to the level of certification costs is removed. Requirements concerning legal personality are also amended to allow groups that are part of a farmer cooperative association, operator cooperative, association, federation, or organisation that has a legal personality.\n\nThe amended Regulation also extends the existing recognition of 11 non-EU countries with equivalent organic production and control systems (“equivalent countries”) from 31 December 2026 to 31 December 2036 . To use the EU organic logo, products from equivalent countries must comply with additional requirements, including a ban on hydroponic production and specific animal welfare rules. Organic terms such as “bio” or “eco” (without the use of the EU logo) may be used for food imported from equivalent countries without meeting these additional requirements.\n\nFurther changes are made in relation to:\n\nproducts for cleaning and disinfection soil fertility and crop rotation in greenhouse production derogations (exceptions) for non-organic inputs in organic production conversion periods for quail, and for cattle and horses withdrawal periods for veterinary treatments rules concerning open-air access for poultry simultaneous grazing of organic and non-organic animals electrodialysis in organic wine production.",
   "impacted_products": "All organic products",
   "what_changing": "The EU institutions have agreed the following amendments to the Organic Regulation 2018/848 .",
@@ -28,9 +28,9 @@
     "https://eur-lex.europa.eu/eli/dir/2006/125/oj/eng"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/eli/reg/2018/848/oj/eng",
-  "detail_fetched_at": "2026-12-19T11:27:11.587647+00:00",
+  "detail_fetched_at": "2026-12-20T11:35:44.049447+00:00",
   "title_fr": "Simplification des règles relatives à l’agriculture biologique",
   "summary_fr": "L'UE met à jour certaines règles relatives aux produits biologiques, notamment la composition des groupes d'opérateurs, les accords d'équivalence avec les pays tiers et…",
   "impacted_products_fr": "Tous les produits biologiques",
-  "translated_at": "2026-12-19T11:27:15.180093+00:00"
+  "translated_at": "2026-12-20T11:35:47.573930+00:00"
 }
