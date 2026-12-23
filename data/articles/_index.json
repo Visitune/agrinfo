@@ -1,11 +1,11 @@
 {
-  "total": 60,
+  "total": 59,
   "articles": [
     "single-use-plastic-packaging-for-fresh-produce",
     "bio-based-plastic-packaging",
     "simplification-of-organic-rules",
-    "update-on-official-controls-of-veterinary-drug-residues-in-animal-products",
     "medicines-for-food-producing-aquatic-species",
+    "update-on-official-controls-of-veterinary-drug-residues-in-animal-products",
     "gsp-procedures-for-granting-and-withdrawing-tariff-preferences-and-applying-safeguard-measures",
     "reports-on-non-compliance-with-eu-food-law-and-agri-food-fraud-october-2026",
     "mineral-oil-hydrocarbons-and-food",
@@ -13,24 +13,24 @@
     "maximum-residue-levels-for-propyzamide",
     "maximum-residue-levels-for-dodine",
     "maximum-residue-levels-for-acequinocyl",
-    "maximum-residue-levels-for-phosphonic-acid",
     "maximum-residue-levels-for-aclonifen",
+    "maximum-residue-levels-for-phosphonic-acid",
     "rasff-notifications-in-october-2026",
-    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
-    "tariff-suspensions-on-certain-agricultural-products-2027",
-    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
     "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
-    "tariff-quotas-on-certain-agricultural-products-2027",
-    "tariff-quotas-on-certain-agricultural-products-2027",
-    "pesticide-residues-in-foods-for-infants-and-young-children",
+    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
+    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
+    "tariff-suspensions-on-certain-agricultural-products-2027",
     "maximum-residue-levels-for-fenpropidin",
+    "tariff-quotas-on-certain-agricultural-products-2027",
+    "maximum-residue-levels-for-etofenprox",
+    "pesticide-residues-in-foods-for-infants-and-young-children",
     "maximum-residue-level-for-hexythiazox",
     "maximum-residue-levels-for-azoxystrobin",
     "maximum-residue-levels-for-spinosad",
     "processing-aids-for-yeast-fermentation-in-reduced-sugar-fruit-juices",
-    "maximum-residue-levels-for-milbemectin",
+    "maximum-residue-limits-for-azocyclotin-and-cyhexatin",
     "maximum-residue-levels-for-dicofol",
-    "maximum-residue-limits-for-azocyclotin-and-cyhexatin"
+    "maximum-residue-levels-for-diazinon"
   ],
   "publications": [
     "eu_rules_on_recycled_plastic-implications_africa_pdf",
@@ -57,12 +57,11 @@
     "exporting_fresh_capsicum_to_eu_2025_pdf",
     "implications-of-organic-regulation-in-dominican-republic_2024_pdf",
     "eu_trade_policy_sep-dec_2024_pdf",
-    "exporting_honey_to_eu_2024_pdf",
     "deforestation_products_africa_2024-c_uxpx9og_pdf",
     "impacts_regulatory_change_europe_middle_east_2024_pdf",
-    "impacts_regulatory_change_latin_america_caribbean_2024_pdf",
+    "impacts_regulatory_change_africa_2024_pdf",
     "impacts_regulatory_change_asia_2024_pdf",
-    "impacts_regulatory_change_africa_2024_pdf"
+    "impacts_regulatory_change_latin_america_caribbean_2024_pdf"
   ],
-  "fetched_at": "2026-12-22T13:28:27.345579+00:00"
+  "fetched_at": "2026-12-23T13:05:11.160857+00:00"
 }
