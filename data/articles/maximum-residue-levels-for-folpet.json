@@ -3,19 +3,19 @@
   "title": "Maximum residue levels for folpet",
   "url": "https://agrinfo.eu/book-of-reports/maximum-residue-levels-for-folpet/",
   "pub_date": "2023-06-05",
-  "revised_date": "Nov. 9, 2026",
+  "revised_date": "Dec. 23, 2026",
   "regulation": "",
-  "summary": "EU to increase MRLs for folpet on bananas and in honey from early 2027",
+  "summary": "Proposal to increase MRLs for folpet on bananas and in honey from early 2027 vetoed by European …",
   "tags": [
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-15T00:24:58.854235+00:00",
-  "update": "The European Union (EU) will raise the maximum residue levels (MRLs) for folpet on bananas from 0.03 to 0.9 mg/kg, and in honey from 0.05 to 0.7 mg/kg. This follows a positive evaluation of their safety for consumers by the European Food Safety Authority.",
+  "fetched_at": "2026-12-24T13:11:16.767976+00:00",
+  "update": "The European Commission, supported by EU Member States, proposed to raise the maximum residue levels (MRLs) for folpet on bananas from 0.03 to 0.9 mg/kg, and in honey from 0.05 to 0.7 mg/kg. This followed a positive evaluation of their safety for consumers by the European Food Safety Authority. In December 2026, the European Parliament voted to block the proposal due to concerns about risks to consumer health and unfair competition for EU banana producers. The proposal must now be reviewed by the European Commission.",
   "impacted_products": "Bananas, honey",
-  "what_changing": "The EU will increase the MRL for folpet on bananas from 0.03 (the limit of determination, LOD) to 0.9 mg/kg, and in honey from 0.05 (LOD) to 0.7 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
+  "what_changing": "The European Commission, supported by EU Member States, proposed to increase the MRL for folpet on bananas from 0.03 (the limit of determination, LOD) to 0.9 mg/kg, and in honey from 0.05 (LOD) to 0.7 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)\n\nOn 15 December 2026, the European Parliament voted in favour of a Resolution opposing the draft Regulation and requesting the European Commission to remove the proposed MRL for bananas.  The Parliament raised concerns about risks to EU consumers in relation to folpet in bananas and the unfair competition for EU banana producers who may not in practice have access folpet available to non-EU producers.",
   "why": "Following an application for a change of MRLs by the producer of folpet, the European Food Safety Authority evaluated the requested changes and concluded that increasing the MRL would not pose a risk for consumers ( EFSA 2026 ).",
-  "timeline": "The new MRLs are expected to apply from early 2027.",
+  "timeline": "The European Parliament’s objection prevents the Commission from adopting the proposed draft Regulation which means that the existing MRLs continue to apply.",
   "actions": "",
   "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
   "resources": "EFSA (2026) Setting of import tolerance for folpet in bananas and modification of the existing maximum residue level in honey . EFSA Journal, 24(7): e10168",
@@ -24,9 +24,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-15T00:26:36.052662+00:00",
+  "detail_fetched_at": "2026-12-24T13:11:27.764101+00:00",
   "title_fr": "Limites maximales de résidus pour le folpet",
-  "summary_fr": "L’UE va augmenter les LMR pour le folpet sur les bananes et dans le miel à partir du début de 2027",
+  "summary_fr": "Proposition d’augmenter les LMR pour le folpet sur les bananes et dans le miel à partir du début de 2027 rejetée par l’Europe…",
   "impacted_products_fr": "Bananes, miel",
-  "translated_at": "2026-12-15T00:26:39.484539+00:00"
+  "translated_at": "2026-12-24T13:11:31.482714+00:00"
 }

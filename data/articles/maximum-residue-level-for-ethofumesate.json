@@ -3,18 +3,18 @@
   "title": "Maximum residue level for ethofumesate",
   "url": "https://agrinfo.eu/book-of-reports/maximum-residue-level-for-ethofumesate/",
   "pub_date": "2026-11-06",
-  "revised_date": "",
+  "revised_date": "Dec. 23, 2026",
   "regulation": "",
-  "summary": "EU to increase ethofumesate MRL on carrots",
+  "summary": "European Commission proposal to increase ethofumesate MRL on carrots from early 2027 blocked by European Parliament",
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-11-30T18:17:08.681616+00:00",
-  "update": "The European Union (EU) will raise the maximum residue level (MRL) for ethofumesate on carrots from 0.03 to 0.1 mg/kg. This follows a positive evaluation of safety for consumers by the European Food Safety Authority.",
+  "fetched_at": "2026-12-24T13:11:16.768469+00:00",
+  "update": "The European Commission proposed to raise the maximum residue level (MRL) for ethofumesate on carrots from 0.03 to 0.1 mg/kg. This follows a positive evaluation of safety for consumers by the European Food Safety Authority. In December 2026, the European Parliament voted to block the proposal due to concerns about the proposed MRL for folpet in bananas included in the same Regulation. The draft Regulation must now be reviewed by the European Commission.",
   "impacted_products": "carrots",
-  "what_changing": "The EU will increase the MRL for ethofumesate on carrots from 0.03 (the limit of determination, LOD) to 0.1 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)",
+  "what_changing": "The European Commission proposed to increase the MRL for ethofumesate on carrots from 0.03 (the limit of determination, LOD) to 0.1 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.) The draft Regulation also included a proposal to increase the MRL for folpet on bananas. In December 2026, the European Parliament adopted a Resolution blocking the proposal due to concerns about risks to consumer health and unfair competition for EU banana producers. The Parliament asked the European Commission to remove folpet from the proposal (keeping changes for ethofumesate).",
   "why": "Following an application for a change of MRLs by the producer of ethofumesate, the European Food Safety Authority has concluded that increasing the MRL would not pose a risk for consumers ( EFSA 2026 ).",
-  "timeline": "The new MRL is expected to apply from early 2027.",
+  "timeline": "The European Parliament’s objection prevents the Commission from adopting the proposed draft Regulation which means that the existing MRLs continue to apply.",
   "actions": "",
   "background": "MRLs are set in accordance with the rules set out in Regulation 396/2005 . For information on current MRLs for other substances, please consult the EU Pesticide Residues database .",
   "resources": "EFSA (2026) Modification of the existing maximum residue level for ethofumesate in carrots . EFSA Journal, 24(7): e10188.",
@@ -23,9 +23,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-11-30T18:18:08.674735+00:00",
+  "detail_fetched_at": "2026-12-24T13:11:36.869920+00:00",
   "title_fr": "Limite maximale de résidus pour l'éthofumesate",
-  "summary_fr": "L'UE va augmenter la LMR d'éthofumesate sur les carottes",
+  "summary_fr": "La proposition de la Commission européenne visant à augmenter la LMR d’éthofumesate sur les carottes à partir du début de 2027 a été bloquée par le Parlement européen",
   "impacted_products_fr": "carottes",
-  "translated_at": "2026-11-30T18:18:12.054886+00:00"
+  "translated_at": "2026-12-24T13:11:40.097930+00:00"
 }

@@ -10,7 +10,7 @@
     "Food safety",
     "Veterinary residues"
   ],
-  "fetched_at": "2026-12-23T13:03:03.872670+00:00",
+  "fetched_at": "2026-12-24T13:11:16.769623+00:00",
   "update": "Competent authorities of both European Union (EU) and non-EU countries must set and implement residue control plans for animal products put on the EU market. Drawing on experience gained since 2022, the EU has adopted two Regulations that:\n\nremove the obligation to take samples of combinations of anti-inflammatory substances, sedatives, and any other pharmacologically active substances [A(3)(f)] for honey and insects add guidance for the selection of combinations of substance groups and commodity groups that competent authorities must apply when designing their annual residue control plan (for group B substances) clarify that where the Regulation refers to “groups of substances”, all substance groups mentioned must be checked – for example, under substance group A(2), samples of A(2)(a), A(2)(b), A(2)(c), and A(2)(d) must be taken; it is not enough to take only samples of A(2)(b).\n\nCompetent authorities should take these clarifications into account when developing their annual residue control plans.",
   "impacted_products": "Animal products",
   "what_changing": "The EU has clarified the requirements regarding residue control plans for pharmacologically active substances in animal products. This is based on the experience of carrying out official controls of veterinary drug residues in line with the rules established in 2022 (see Official controls of veterinary drug residues in products of animal origin ).\n\nThe EU has introduced the following clarifications.\n\nRemoval of the mandatory sampling requirement for substances in group A(3)(f) for insects and honey. These substances are prohibited anti-inflammatories, sedatives, and any other pharmacologically active substances (Regulation 2022/1644 , Annex II, A.1). For group B substances authorised for use in food-producing animals, guidance for selection of combinations of substance groups and commodity groups that competent authorities must apply when designing their annual residue control plan (see Table 1 for details). Clarification that where categories of substance groups containing different groups of substances must be tested, all substance groups in these categories should be checked (according to Regulation 2022/1644 , Annex II): for group A(2), the substances are (a) chloramphenicol; (b) nitrofurans; (c) dimetridazole, metronidazole, ronidazole, and other nitro-imidazoles; and (d) other substances for group A(3)(f), the substances are anti-inflammatories, sedatives, and any other pharmacologically active substances for group B(1)(d), the substances are non-steroidal anti-inflammatory drugs (NSAIDs), corticosteroids, and glucocorticosteroids.",
@@ -28,9 +28,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02022R1646-20250101"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602092",
-  "detail_fetched_at": "2026-12-23T13:03:24.482935+00:00",
+  "detail_fetched_at": "2026-12-24T13:11:57.822959+00:00",
   "title_fr": "Point sur les contrôles officiels des résidus de médicaments vétérinaires dans les produits d’origine animale",
   "summary_fr": "L’UE clarifie les plans de contrôle des résidus de substances pharmacologiquement actives dans les produits animaux – application à partir du 1er janvier…",
   "impacted_products_fr": "Produits animaux",
-  "translated_at": "2026-12-23T13:03:27.903549+00:00"
+  "translated_at": "2026-12-24T13:12:01.234376+00:00"
 }
