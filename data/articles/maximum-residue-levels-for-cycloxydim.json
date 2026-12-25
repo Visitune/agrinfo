@@ -10,7 +10,7 @@
     "Food safety",
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-24T13:11:16.768237+00:00",
+  "fetched_at": "2026-12-25T12:59:59.806968+00:00",
   "update": "The European Commission proposed to increase the maximum residue level (MRL) for cycloxydim in honey from 0.05 to 0.6 mg/kg. This follows a positive evaluation of its safety for consumers by the European Food Safety Authority. In December 2026, the European Parliament voted to block the proposal due to concerns about the proposed MRL for folpet in bananas included in the same Regulation. The draft Regulation must now be reviewed by the European Commission.",
   "impacted_products": "Honey and other apiculture products",
   "what_changing": "The European Commission proposed to increase the MRL for cycloxydim in honey from 0.05 (the limit of determination, LOD) to 0.6 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.)\n\nThe draft Regulation also included a proposal to increase the MRL for folpet on bananas. In December 2026, the European Parliament adopted a Resolution blocking the proposal due to concerns about risks to consumer health and unfair competition for EU banana producers. The Parliament asked the European Commission to remove folpet from the proposal (keeping changes for cycloxydim).",
@@ -25,9 +25,9 @@
     "https://eur-lex.europa.eu/eli/reg/2025/581/oj"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-24T13:11:32.353434+00:00",
+  "detail_fetched_at": "2026-12-25T13:00:20.312655+00:00",
   "title_fr": "Limites maximales de résidus pour le cycloxydime",
-  "summary_fr": "Proposition de la Commission européenne d'augmenter la LMR pour le cycloxydime dans le miel à partir du début de 2027",
+  "summary_fr": "Proposition de la Commission européenne visant à augmenter la LMR pour le cycloxydime dans le miel à partir du début de 2027",
   "impacted_products_fr": "MIEL ET AUTRES PRODUITS DE L' APICULTURE",
-  "translated_at": "2026-12-24T13:11:36.102193+00:00"
+  "translated_at": "2026-12-25T13:00:23.846804+00:00"
 }

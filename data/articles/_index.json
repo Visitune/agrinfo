@@ -1,11 +1,11 @@
 {
   "total": 59,
   "articles": [
-    "maximum-residue-level-for-mepiquat",
-    "maximum-residue-levels-for-acetamiprid",
     "maximum-residue-levels-for-folpet",
-    "maximum-residue-levels-for-cycloxydim",
+    "maximum-residue-levels-for-acetamiprid",
     "maximum-residue-level-for-ethofumesate",
+    "maximum-residue-level-for-mepiquat",
+    "maximum-residue-levels-for-cycloxydim",
     "single-use-plastic-packaging-for-fresh-produce",
     "bio-based-plastic-packaging",
     "simplification-of-organic-rules",
@@ -16,21 +16,21 @@
     "mineral-oil-hydrocarbons-and-food",
     "euuk-sps-agreement",
     "maximum-residue-levels-for-propyzamide",
-    "maximum-residue-levels-for-phosphonic-acid",
-    "maximum-residue-levels-for-aclonifen",
-    "maximum-residue-levels-for-dodine",
     "maximum-residue-levels-for-acequinocyl",
+    "maximum-residue-levels-for-dodine",
+    "maximum-residue-levels-for-aclonifen",
+    "maximum-residue-levels-for-phosphonic-acid",
     "rasff-notifications-in-october-2026",
-    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
-    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
     "feed-additives-septemberoctober-2026-authorisations-reauthorisations-and-changes",
     "tariff-suspensions-on-certain-agricultural-products-2027",
-    "maximum-residue-levels-for-fenpropidin",
+    "official-veterinarians-treatment-of-meat-containing-medicine-residues",
+    "maximum-limits-for-cereulide-toxin-in-foods-for-infants",
     "tariff-quotas-on-certain-agricultural-products-2027",
-    "pesticide-residues-in-foods-for-infants-and-young-children",
     "maximum-residue-levels-for-etofenprox",
-    "maximum-residue-level-for-hexythiazox",
-    "maximum-residue-levels-for-azoxystrobin"
+    "maximum-residue-levels-for-fenpropidin",
+    "pesticide-residues-in-foods-for-infants-and-young-children",
+    "maximum-residue-levels-for-azoxystrobin",
+    "maximum-residue-level-for-hexythiazox"
   ],
   "publications": [
     "eu_rules_on_recycled_plastic-implications_africa_pdf",
@@ -63,5 +63,5 @@
     "impacts_regulatory_change_asia_2024_pdf",
     "impacts_regulatory_change_latin_america_caribbean_2024_pdf"
   ],
-  "fetched_at": "2026-12-24T13:13:17.897905+00:00"
+  "fetched_at": "2026-12-25T13:02:09.360927+00:00"
 }

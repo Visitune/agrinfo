@@ -9,7 +9,7 @@
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-24T13:11:16.768469+00:00",
+  "fetched_at": "2026-12-25T12:59:59.806134+00:00",
   "update": "The European Commission proposed to raise the maximum residue level (MRL) for ethofumesate on carrots from 0.03 to 0.1 mg/kg. This follows a positive evaluation of safety for consumers by the European Food Safety Authority. In December 2026, the European Parliament voted to block the proposal due to concerns about the proposed MRL for folpet in bananas included in the same Regulation. The draft Regulation must now be reviewed by the European Commission.",
   "impacted_products": "carrots",
   "what_changing": "The European Commission proposed to increase the MRL for ethofumesate on carrots from 0.03 (the limit of determination, LOD) to 0.1 mg/kg. (The LOD is the lowest level that can be detected using the most modern and reliable analytical methods.) The draft Regulation also included a proposal to increase the MRL for folpet on bananas. In December 2026, the European Parliament adopted a Resolution blocking the proposal due to concerns about risks to consumer health and unfair competition for EU banana producers. The Parliament asked the European Commission to remove folpet from the proposal (keeping changes for ethofumesate).",
@@ -23,9 +23,9 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-24T13:11:36.869920+00:00",
-  "title_fr": "Limite maximale de résidus pour l'éthofumesate",
+  "detail_fetched_at": "2026-12-25T13:00:11.732524+00:00",
+  "title_fr": "Limite maximale de résidus pour l’éthofumesate",
   "summary_fr": "La proposition de la Commission européenne visant à augmenter la LMR d’éthofumesate sur les carottes à partir du début de 2027 a été bloquée par le Parlement européen",
   "impacted_products_fr": "carottes",
-  "translated_at": "2026-12-24T13:11:40.097930+00:00"
+  "translated_at": "2026-12-25T13:00:15.173400+00:00"
 }

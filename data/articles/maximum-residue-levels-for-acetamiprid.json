@@ -9,7 +9,7 @@
   "tags": [
     "Pesticide MRLs"
   ],
-  "fetched_at": "2026-12-24T13:11:16.767709+00:00",
+  "fetched_at": "2026-12-25T12:59:59.805738+00:00",
   "update": "The European Commission, supported by EU Member States, proposed to increase the maximum residue levels (MRLs) for acetamiprid on plums, soyabeans, parsley, rosemary, basil and edible flowers. In December 2026, the European Parliament voted to block the proposal due to concerns about risks to bees linked to use of acetamiprid. The proposal must now be reviewed by the European Commission.",
   "impacted_products": "",
   "what_changing": "The European Commission proposed to increase the maximum residue level (MRL) for acetamiprid on plums, soyabeans, parsley, rosemary, basil and edible flowers as summarised in Table 1.\n\nOn 15 December 2026, the European Parliament voted in favour of a Resolution opposing the draft Regulation and requesting the European Commission to withdraw the draft Regulation and propose a new one reducing MRLs for acetamiprid. The Parliament objected to the proposal due to concerns about its high toxicity to bees and wild pollinators.",
@@ -26,8 +26,8 @@
     "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202600876"
   ],
   "eurlex_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02005R0396-20220516",
-  "detail_fetched_at": "2026-12-24T13:11:24.660877+00:00",
+  "detail_fetched_at": "2026-12-25T13:00:08.026282+00:00",
   "title_fr": "Limites maximales de résidus pour l’acétamipride",
-  "summary_fr": "Proposition de la Commission européenne visant à augmenter les LMR d'acétamipride pour les prunes, les graines de soja, le persil, le romarin, le basilic et les fleurs comestibles à partir du …",
-  "translated_at": "2026-12-24T13:11:27.264428+00:00"
+  "summary_fr": "Proposition de la Commission européenne visant à augmenter les LMR d'acétamipride pour les prunes, le soja, le persil, le romarin, le basilic et les fleurs comestibles à partir du …",
+  "translated_at": "2026-12-25T13:00:10.754931+00:00"
 }
